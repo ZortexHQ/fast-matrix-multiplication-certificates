@@ -1,0 +1,23 @@
+{
+  "command": "python3 reproduce_world_records.py --all --jobs 2",
+  "exit_code": 0,
+  "elapsed_seconds": 151.442,
+  "finished_utc": "2026-12-07T17:11:33.655356+00:00",
+  "files_sha256": {
+    "reproduce_world_records.py": "255b4ff1a718f8da86d4d9a94090ec6b97d25be56e08853cc9a79973597b0177",
+    "verify_catalog.py": "1dcd538c74ccda111f6735a248d904e44cfaba5c9ed77044cc20f6d346da03a9",
+    "verify_manifest.py": "fb32c8080f5d707025f6607536c1b2f9b8b508bfc9e25c2dbf974f0c17579286",
+    "verify_scheme.py": "a942867ed8304107b96979e9822ce9ce5067c737e3e5eb98cdd66b011d7a814a",
+    "verify_json_exact.cpp": "74c507b9bfb73f6747ed06a8baf12414567e54f107f3e3902c423c387704849f",
+    "fmm_sota.json": "d02947a0312886b82ccd552539a70c2f0354cbe1c6fc5c0e39c38fa6df64e92e",
+    "all_438_certified_manifest.json": "56d60f81db68dcf401cb13573847ea8b8cc06a9e36dffea07234d53135225088",
+    "catalog/improved_ranks.json": "4cae83c5643cbbe776b86ce2d0c9aea85606cddcbfacac875c44f0979f1b4fd8"
+  },
+  "output_sha256": "77af380ebdb886fb53208a76c7d1adbf1e219af4b15824571487d564a72dd8a0",
+  "environment": {
+    "platform": "Linux x86_64",
+    "python": "3.12.16",
+    "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+    "workers": 2
+  }
+}
