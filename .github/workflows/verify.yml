@@ -1,0 +1,23 @@
+name: Verify all 499 certificates
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  exact-identities:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install native build dependencies
+        run: sudo apt-get update && sudo apt-get install -y g++ zlib1g-dev
+      - name: Check all certificates and reconstruct catalog
+        shell: bash
+        run: |
+          set -o pipefail
+          python3 reproduce_world_records.py --all --jobs 2 | tee verification.txt
+          grep -F 'PASS: 499/499 selected certificates, 438 formats, 17,033,363,120 scalar equations' verification.txt >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: exact-verification
+          path: verification.txt

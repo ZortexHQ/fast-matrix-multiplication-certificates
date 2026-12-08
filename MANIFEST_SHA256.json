@@ -4,7 +4,7 @@
     ".gitignore": "66ff13aa7feaa186fd57de921d6807e8927ecc877cb26ba562c0c78cff4b910e",
     "FMM_Paper.md": "6891a2963c80e8a24ad3c51116b9b44cc26b0b8c7de866591826c707fabe6c33",
     "PROVENANCE.md": "c674678083c15e90e1d5696a204fd829c52fb34457253b5b738baa0b239d8589",
-    "README.md": "f1876123e2533d245d1e4969374c091133385867b2789f67a8c33cb1a733df3a",
+    "README.md": "7269ff2d5476f894ff4488b0c74871c0e0bef1803726b7b4b4ff481f121efbbb",
     "all_438_certified_manifest.json": "56d60f81db68dcf401cb13573847ea8b8cc06a9e36dffea07234d53135225088",
     "catalog/improved_ranks.json": "4cae83c5643cbbe776b86ce2d0c9aea85606cddcbfacac875c44f0979f1b4fd8",
     "docs/EVIDENCE.md": "15c0381fc342625de477890481e0b5537d267b2fc8eabe922c413ea7ea020fda",
@@ -523,6 +523,7 @@
     "verify_catalog.py": "1dcd538c74ccda111f6735a248d904e44cfaba5c9ed77044cc20f6d346da03a9",
     "verify_json_exact.cpp": "74c507b9bfb73f6747ed06a8baf12414567e54f107f3e3902c423c387704849f",
     "verify_manifest.py": "fb32c8080f5d707025f6607536c1b2f9b8b508bfc9e25c2dbf974f0c17579286",
-    "verify_scheme.py": "a942867ed8304107b96979e9822ce9ce5067c737e3e5eb98cdd66b011d7a814a"
+    "verify_scheme.py": "a942867ed8304107b96979e9822ce9ce5067c737e3e5eb98cdd66b011d7a814a",
+    ".github/workflows/verify.yml": "c7dc1720a1f45d5e43d86fc0649840c71a0011841b0752114d7f7ef089bdda71"
   }
 }
