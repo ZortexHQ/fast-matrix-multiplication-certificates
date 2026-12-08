@@ -1,0 +1,15 @@
+PASS baseline SHA-256: d02947a0312886b82ccd552539a70c2f0354cbe1c6fc5c0e39c38fa6df64e92e
+PASS inventory: 438 primary formats + 61 variants = 499 files
+PASS catalog arithmetic: 9,481 rank reductions; 209 ternary formats; primary rings {'Z': 232, 'Q': 58, 'ZT': 148}
+PASS file preflight: 50/499
+PASS file preflight: 100/499
+PASS file preflight: 150/499
+PASS file preflight: 200/499
+PASS file preflight: 250/499
+PASS file preflight: 300/499
+PASS file preflight: 350/499
+PASS file preflight: 400/499
+PASS file preflight: 450/499
+PASS file preflight: 499/499
+PASS all decompressed hashes, dimensions, ranks, rings and int128 bounds; maximum conservative accumulator bound=342270
+Input validation complete in 137.78s. Brent equations were not evaluated.

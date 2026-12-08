@@ -6,6 +6,10 @@ This collection gives the complete coefficients of 499 bilinear algorithms: 438 
 
 [Proof](docs/PROOF.md) · [All results](docs/RESULTS.md) · [Verify](docs/VERIFY.md) · [Paper](FMM_Paper.md) · [Research article](https://zortex.me/journal/matrix-multiplication-with-certificates) · [Download this collection](https://zortex.me/static/research/fmm-certificates/verification.zip)
 
+## Verification on GitHub
+
+[Open the complete verification runs](https://github.com/ZortexHQ/scarecrow-outstanding-in-his-field/actions/workflows/verify.yml). Select a run to see its commit, the result for every certificate, and the final equation count. Each run also provides a downloadable transcript. The [archived full run](results/full-499-output.txt) is readable directly in the repository.
+
 ## Three formulas to inspect
 
 | Matrix format | Catalog bound | New bound | Complete evidence |

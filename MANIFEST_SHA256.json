@@ -4,7 +4,7 @@
     ".gitignore": "66ff13aa7feaa186fd57de921d6807e8927ecc877cb26ba562c0c78cff4b910e",
     "FMM_Paper.md": "6891a2963c80e8a24ad3c51116b9b44cc26b0b8c7de866591826c707fabe6c33",
     "PROVENANCE.md": "c674678083c15e90e1d5696a204fd829c52fb34457253b5b738baa0b239d8589",
-    "README.md": "f1876123e2533d245d1e4969374c091133385867b2789f67a8c33cb1a733df3a",
+    "README.md": "7269ff2d5476f894ff4488b0c74871c0e0bef1803726b7b4b4ff481f121efbbb",
     "all_438_certified_manifest.json": "56d60f81db68dcf401cb13573847ea8b8cc06a9e36dffea07234d53135225088",
     "catalog/improved_ranks.json": "4cae83c5643cbbe776b86ce2d0c9aea85606cddcbfacac875c44f0979f1b4fd8",
     "docs/EVIDENCE.md": "15c0381fc342625de477890481e0b5537d267b2fc8eabe922c413ea7ea020fda",
@@ -16,7 +16,7 @@
     "docs/formulas/4x12x28.md": "2b33b60ce30dd2944db33880a7b745985c1e1a2ac0ffd703723e8ba461e847a3",
     "fmm_sota.json": "d02947a0312886b82ccd552539a70c2f0354cbe1c6fc5c0e39c38fa6df64e92e",
     "reproduce_world_records.py": "255b4ff1a718f8da86d4d9a94090ec6b97d25be56e08853cc9a79973597b0177",
-    "results/README.md": "8cab1d2801094c2ba138fa7a7d261d6e68e5843071f748aed92710acec7fa463",
+    "results/README.md": "0991914b2698aa566283f18df3c079a4d8d3764e0dfeb4080798fb4238d134e1",
     "results/full-499-output.txt": "77af380ebdb886fb53208a76c7d1adbf1e219af4b15824571487d564a72dd8a0",
     "results/full-499-run.json": "1293a82ca410f6b271d32b0311a7d7a1584b6ce03d8a89737e7751c6d95cd311",
     "schemes_all_438/RECORD_10x16x31_m2986_ZT.json.gz": "07b150de617a672373355286ed632b8ed11fdd8ae83755d244ae0f490c6ba5bf",
@@ -523,6 +523,10 @@
     "verify_catalog.py": "1dcd538c74ccda111f6735a248d904e44cfaba5c9ed77044cc20f6d346da03a9",
     "verify_json_exact.cpp": "74c507b9bfb73f6747ed06a8baf12414567e54f107f3e3902c423c387704849f",
     "verify_manifest.py": "fb32c8080f5d707025f6607536c1b2f9b8b508bfc9e25c2dbf974f0c17579286",
-    "verify_scheme.py": "a942867ed8304107b96979e9822ce9ce5067c737e3e5eb98cdd66b011d7a814a"
+    "verify_scheme.py": "a942867ed8304107b96979e9822ce9ce5067c737e3e5eb98cdd66b011d7a814a",
+    ".github/workflows/verify.yml": "436bd6fd8e33f78ad1bdbdc3de5d70e06350c98aaad066f35ff9268adeaa4bae",
+    "results/arithmetic-preflight.txt": "295252605a04c1bc3223e0baa74350754c771a301990927bcac72f663582ecf4",
+    "results/slab-regression.json": "b591d062f2337f8b237d0401bb091989c3fa87c8bda3965f4fa81178d1546ef3",
+    "results/upstream-baseline-comparison.json": "80e9753199a35cb6bc32097c0fad482a1cd718cd2b57547ac6b4ea92c73fe708"
   }
 }
