@@ -1,0 +1,67 @@
+{
+  "positive_comparisons": [
+    {
+      "file": "schemes_all_438/RECORD_4x12x26_m840_ZT.json.gz",
+      "ring": "ZT",
+      "equations": 1557504,
+      "dense": {
+        "exit": 0,
+        "elapsed_s": 0.056,
+        "stdout": "[PASS] schemes_all_438/RECORD_4x12x26_m840_ZT.json.gz: <4,12,26> rank=840 ring=ZT={-1,0,+1} exact_residual=0 (1557504 Brent eqs checked)",
+        "stderr": ""
+      },
+      "slab": {
+        "exit": 0,
+        "elapsed_s": 0.023,
+        "stdout": "[PASS] schemes_all_438/RECORD_4x12x26_m840_ZT.json.gz: <4,12,26> rank=840 ring=ZT={-1,0,+1} exact_residual=0 (1557504 Brent eqs checked)",
+        "stderr": ""
+      }
+    },
+    {
+      "file": "schemes_all_438/RECORD_3x21x23_m1076_Z.json.gz",
+      "ring": "Z",
+      "equations": 2099601,
+      "dense": {
+        "exit": 0,
+        "elapsed_s": 0.041,
+        "stdout": "[PASS] schemes_all_438/RECORD_3x21x23_m1076_Z.json.gz: <3,21,23> rank=1076 ring=Z exact_residual=0 (2099601 Brent eqs checked)",
+        "stderr": ""
+      },
+      "slab": {
+        "exit": 0,
+        "elapsed_s": 0.024,
+        "stdout": "[PASS] schemes_all_438/RECORD_3x21x23_m1076_Z.json.gz: <3,21,23> rank=1076 ring=Z exact_residual=0 (2099601 Brent eqs checked)",
+        "stderr": ""
+      }
+    },
+    {
+      "file": "schemes_all_438/RECORD_3x21x28_m1302_Q.json.gz",
+      "ring": "Q",
+      "equations": 3111696,
+      "dense": {
+        "exit": 0,
+        "elapsed_s": 0.049,
+        "stdout": "[PASS] schemes_all_438/RECORD_3x21x28_m1302_Q.json.gz: <3,21,28> rank=1302 ring=Q exact_residual=0 (3111696 Brent eqs checked)",
+        "stderr": ""
+      },
+      "slab": {
+        "exit": 0,
+        "elapsed_s": 0.036,
+        "stdout": "[PASS] schemes_all_438/RECORD_3x21x28_m1302_Q.json.gz: <3,21,28> rank=1302 ring=Q exact_residual=0 (3111696 Brent eqs checked)",
+        "stderr": ""
+      }
+    }
+  ],
+  "negative_coefficient": {
+    "dense": {
+      "exit": 1,
+      "stdout": "[FAIL] intentional_coefficient_error.json: <4,12,26> rank=840 ring=Z exact_residual=18 (1557504 Brent eqs checked)",
+      "stderr": ""
+    },
+    "slab": {
+      "exit": 1,
+      "stdout": "[FAIL] intentional_coefficient_error.json: <4,12,26> rank=840 ring=Z exact_residual=18 (1557504 Brent eqs checked)",
+      "stderr": ""
+    }
+  }
+}
