@@ -1,6 +1,6 @@
 # Sources and attribution
 
-The coefficient certificates and accompanying verification are supplied by **ZortexHQ**. Author information and the mathematical development are given in the [paper](https://zortex.me/journal/matrix-multiplication-with-certificates).
+The exact tensor decompositions and accompanying verification are supplied by **ZortexHQ**. Author information and the mathematical development are given in the [paper](https://zortex.me/journal/matrix-multiplication-with-certificates).
 
 ## Reference catalog
 
@@ -14,8 +14,8 @@ The bundled `fmm_sota.json` is the unmodified file at [`sedoglavic/fmm_digest`, 
 
 The baseline contains 5,456 unordered formats with dimensions between 2 and 32. Verification checks this exact hash before comparing any improvement. The improved table retains the baseline digest in `previous_hash`.
 
-## Certificates and checks
+## Decompositions and checks
 
-Each certificate contains every row of its three coefficient arrays. The [manifest](all_438_certified_manifest.json) records each decompressed JSON SHA-256. The readable formulas are generated directly from those arrays.
+Each decomposition contains every row of its three coefficient arrays. The [manifest](all_438_certified_manifest.json) records each decompressed JSON SHA-256. The readable formulas are generated directly from those arrays.
 
 The Python verifier uses arbitrary-precision fractions. The native verifier uses denominator-cleared integers after validating conservative arithmetic bounds. Catalog validation applies restriction, direct sums and Kronecker products to the supplied ranks. The coefficients themselves are the proof objects.

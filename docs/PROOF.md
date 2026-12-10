@@ -13,11 +13,11 @@ Start with either complete formula in a browser:
 | 4 × 12 × 26, 840 products | [Markdown](formulas/4x12x26.md) | [21,074-byte gzip](../schemes_all_438/RECORD_4x12x26_m840_ZT.json.gz) |
 | 4 × 12 × 28, 895 products | [Markdown](formulas/4x12x28.md) | [23,140-byte gzip](../schemes_all_438/RECORD_4x12x28_m895_ZT.json.gz) |
 
-The Markdown formulas are generated from the committed certificates by [`scripts/export_readable_formula.py`](../scripts/export_readable_formula.py). Each includes its decompressed source hash and a regeneration command. The [complete result index](RESULTS.md) links every other certificate.
+The Markdown formulas are generated from the committed decompositions by [`scripts/export_readable_formula.py`](../scripts/export_readable_formula.py). Each includes its decompressed source hash and a regeneration command. The [complete result index](RESULTS.md) links every other decomposition.
 
 ## The identity that proves correctness
 
-Let $A$ be an $m\times n$ matrix and $B$ an $n\times p$ matrix. A certificate contains $R$ triples $(u_r,v_r,w_r)$ and defines
+Let $A$ be an $m\times n$ matrix and $B$ an $n\times p$ matrix. A decomposition contains $R$ triples $(u_r,v_r,w_r)$ and defines
 
 $$
 P_r=\left(\sum_{i=0}^{m-1}\sum_{k=0}^{n-1}u_{r,i,k}A_{i,k}\right)
@@ -29,7 +29,7 @@ $$
 C_{i',j'}=\sum_{r=1}^{R}w_{r,j',i'}P_r.
 $$
 
-There are exactly $R$ products of input-dependent linear forms. The certificate is correct if and only if
+There are exactly $R$ products of input-dependent linear forms. The decomposition is correct if and only if
 
 $$
 \boxed{\displaystyle
@@ -44,7 +44,7 @@ $$
 (mn)(np)(pm)=(mnp)^2
 $$
 
-scalar equations per certificate, including equations whose target coefficient is zero.
+scalar equations per decomposition, including equations whose target coefficient is zero.
 
 **Proof.** Substitute the definition of $P_r$ into $C_{i',j'}$ and distribute the finite sums. The coefficient of each monomial $A_{i,k}B_{\ell,j}$ is the left-hand side of the boxed equation. If the equations hold, only terms with $i=i'$, $j=j'$, and $k=\ell$ remain, so
 
@@ -86,11 +86,11 @@ The coefficients determine where that algorithm works:
 | :--- | :--- | :--- |
 | `ZT` | All coefficients are −1, 0, or +1 | Every commutative ring; preprocessing and output combination use additions and subtractions |
 | `Z` | All coefficients are integers | Every commutative ring |
-| `Q` | At least one nonintegral rational coefficient | The rationals and rings/fields in which all certificate denominators are invertible |
+| `Q` | At least one nonintegral rational coefficient | The rationals and rings/fields in which all decomposition denominators are invertible |
 
-Integer polynomial identities remain identities under the canonical map from $\mathbb Z$ into any commutative ring. For a rational identity, the same argument applies after adjoining inverses for its denominators. Thus the all-characteristic claim applies to `ZT` and `Z` certificates; a `Q` label alone does not establish it.
+Integer polynomial identities remain identities under the canonical map from $\mathbb Z$ into any commutative ring. For a rational identity, the same argument applies after adjoining inverses for its denominators. Thus the all-characteristic claim applies to `ZT` and `Z` decompositions; a `Q` label alone does not establish it.
 
-The primary collection has 148 `ZT`, 232 `Z`, and 58 `Q` certificates. The extra 61 `ZT` variants bring the number of formats with a ternary improvement to **209**. For some formats the ternary variant uses more products than the best integer or rational certificate, while still improving the baseline.
+The primary collection has 148 `ZT`, 232 `Z`, and 58 `Q` decompositions. The extra 61 `ZT` variants bring the number of formats with a ternary improvement to **209**. For some formats the ternary variant uses more products than the best integer or rational decomposition, while still improving the baseline.
 
 Multiplication count is an algebraic cost measure. Addition count, memory traffic, numerical conditioning, and measured execution speed are separate properties.
 
@@ -102,7 +102,7 @@ The [baseline table](../fmm_sota.json) is seeded with the 438 verified upper bou
 2. **Direct sum:** split any matrix dimension and combine algorithms for the pieces. Their product counts add.
 3. **Kronecker product:** compose two decompositions. Their dimensions and product counts multiply componentwise.
 
-These operations preserve the relevant tensor identities. The resulting [5,456-entry table](../catalog/improved_ranks.json) has **517 strict improvements**, including **79 additional formats** beyond the 438 explicit certificate formats. Those 79 are catalog consequences; they are not 79 extra committed coefficient files.
+These operations preserve the relevant tensor identities. The resulting [5,456-entry table](../catalog/improved_ranks.json) has **517 strict improvements**, including **79 additional formats** beyond the 438 explicit decomposition formats. Those 79 are catalog consequences; they are not 79 extra committed coefficient files.
 
 The reproduction command recomputes this closure from the baseline and explicit ranks, checks that every resulting rank equals the committed update, and checks the table's schema and closure consistency. A closure calculation by itself does not verify the explicit coefficient identities; `--all` performs those checks too.
 

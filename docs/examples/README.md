@@ -2,7 +2,7 @@
 
 [Overview](../../README.md) · [Proof](../PROOF.md) · [Verification](../VERIFY.md) · [All 438 formats](../RESULTS.md)
 
-Each example gives a complete coefficient certificate, the mathematical statement it proves, the baseline comparison, and a command that checks it. The [full reproduction command](../VERIFY.md#three-featured-formulas) verifies all three.
+Each example gives a complete exact tensor decomposition, the mathematical statement it proves, the baseline comparison, and a command that checks it. The [full reproduction command](../VERIFY.md#three-featured-formulas) verifies all three.
 
 ## 1. An 840-product formula you can read in full
 
@@ -11,10 +11,10 @@ Each example gives a complete coefficient certificate, the mathematical statemen
 | Object | Direct link |
 | :--- | :--- |
 | Every term, in readable text | [Complete 840-product formula](../formulas/4x12x26.md) |
-| Compact certificate | [21,074-byte `.json.gz`](../../schemes_all_438/RECORD_4x12x26_m840_ZT.json.gz) |
+| Compact decomposition | [21,074-byte `.json.gz`](../../schemes_all_438/RECORD_4x12x26_m840_ZT.json.gz) |
 | Baseline | [Pinned table](../../fmm_sota.json): `format: [4,12,26]`, `rank: 841` |
 
-For every $A\in R^{4\times12}$ and $B\in R^{12\times26}$ over a commutative ring $R$, form the 840 products described by the certificate and combine their outputs using `w`. The [coefficient proof](../PROOF.md#the-identity-that-proves-correctness) reduces correctness to **1,557,504** exact scalar equations.
+For every $A\in R^{4\times12}$ and $B\in R^{12\times26}$ over a commutative ring $R$, form the 840 products described by the decomposition and combine their outputs using `w`. The [coefficient proof](../PROOF.md#the-identity-that-proves-correctness) reduces correctness to **1,557,504** exact scalar equations.
 
 Here is the first product, using the readable formula's one-based notation:
 
@@ -41,7 +41,7 @@ python3 verify_scheme.py schemes_all_438/RECORD_4x12x28_m895_ZT.json.gz
 
 **Claim:** a $16\times18$ matrix times an $18\times19$ matrix can be computed with **3,144 products**, improving the baseline bound of **3,204** by **60**.
 
-- [Complete certificate, 147,805 bytes compressed](../../schemes_all_438/RECORD_16x18x19_m3144_ZT.json.gz)
+- [Complete decomposition, 147,805 bytes compressed](../../schemes_all_438/RECORD_16x18x19_m3144_ZT.json.gz)
 - [Manifest](../../all_438_certified_manifest.json): `format: [16,18,19]`, `new_rank: 3144`, `ring: ZT`
 - [Baseline](../../fmm_sota.json): `format: [16,18,19]`, `rank: 3204`
 
@@ -63,13 +63,13 @@ $$
 \frac{3\log(3144)}{\log(16\cdot18\cdot19)}\approx2.806859<\log_2 7.
 $$
 
-This describes the exponent obtained from this construction. Its exact all-ring identity is the primary certificate result.
+This describes the exponent obtained from this construction. Its exact all-ring identity is the primary decomposition result.
 
 ## 3. Saving 132 products in one format
 
 **Claim:** a $15\times28$ matrix times a $28\times31$ matrix can be computed with **7,134 products**, improving the baseline bound of **7,266** by **132**. This is the largest absolute primary rank reduction in the manifest.
 
-- [Complete certificate, 432,678 bytes compressed](../../schemes_all_438/RECORD_15x28x31_m7134_ZT.json.gz)
+- [Complete decomposition, 432,678 bytes compressed](../../schemes_all_438/RECORD_15x28x31_m7134_ZT.json.gz)
 - [Manifest](../../all_438_certified_manifest.json): `format: [15,28,31]`, `new_rank: 7134`, `ring: ZT`
 - [Baseline](../../fmm_sota.json): `format: [15,28,31]`, `rank: 7266`
 
@@ -85,4 +85,4 @@ Expected native result:
 <15,28,31> rank=7134 ring=ZT={-1,0,+1} exact_residual=0 (169520400 Brent eqs checked)
 ```
 
-The [saved full run](../../results/README.md) includes this certificate, the other examples, and all remaining manifest files.
+The [saved full run](../../results/README.md) includes this decomposition, the other examples, and all remaining manifest files.
