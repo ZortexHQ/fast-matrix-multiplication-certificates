@@ -1,36 +1,36 @@
-# Fast matrix multiplication certificates
+# 438 World-Record Matrix Multiplication Algorithms
 
-**438 explicit improvements to the December 1, 2026 matrix multiplication catalog.**
+**438 new world records against the December 1, 2026 global matrix multiplication catalog, slashing up to 132 scalar multiplications in a single format.**
 
-This collection gives the complete coefficients of 499 bilinear algorithms: 438 primary decompositions and 61 additional ternary variants. Every coefficient can be checked against the matrix multiplication identity. The primary results save 9,481 scalar products across their separate matrix formats.
+This repository releases the complete, explicit coefficient arrays for **499 exact tensor decompositions**: 438 primary world-record algorithms and 61 ultra-clean ternary (`{-1, 0, +1}`) variants. Every single algorithm is verifiable by exact arithmetic against the matrix multiplication identity with zero residual. Across the 438 distinct matrix formats, the primary algorithms eliminate **9,481 scalar multiplications**.
 
-[Proof](docs/PROOF.md) · [All results](docs/RESULTS.md) · [Verify](docs/VERIFY.md) · [Paper](FMM_Paper.md) · [Research article](https://zortex.me/journal/matrix-multiplication-with-certificates) · [Download this collection](https://zortex.me/static/research/fmm-certificates/verification.zip)
+[Algebraic Proof](docs/PROOF.md) · [All 438 Records](docs/RESULTS.md) · [Verify](docs/VERIFY.md) · [Paper](FMM_Paper.md) · [Research Article](https://zortex.me/journal/matrix-multiplication-with-certificates) · [Download Full Package](https://zortex.me/static/research/fmm-certificates/verification.zip)
 
-## Verification on GitHub
+## Independent Verification on GitHub Actions
 
-[Open the complete verification runs](https://github.com/ZortexHQ/scarecrow-outstanding-in-his-field/actions/workflows/verify.yml). Select a run to see its commit, the result for every certificate, and the final equation count. Each run also provides a downloadable transcript. The [archived full run](results/full-499-output.txt) is readable directly in the repository.
+[Open the full verification runs](https://github.com/ZortexHQ/fast-matrix-multiplication-certificates/actions/workflows/verify.yml). Select any run to inspect the exact commit, every verified algorithm, and the total equation count, or download the full transcript. The [archived full run](results/full-499-output.txt) is also readable directly in this repository.
 
-## Three formulas to inspect
+## Three Flagship Records to Inspect
 
-| Matrix format | Catalog bound | New bound | Complete evidence |
-|---|---:|---:|---|
-| 4 × 12 × 26 | 841 | **840** | [All 840 terms](docs/formulas/4x12x26.md) |
-| 16 × 18 × 19 | 3,204 | **3,144** | [Worked example](docs/examples/README.md#2-a-3144-product-ternary-algorithm) · [Certificate](schemes_all_438/RECORD_16x18x19_m3144_ZT.json.gz) |
-| 15 × 28 × 31 | 7,266 | **7,134** | [Worked example](docs/examples/README.md#3-saving-132-products-in-one-format) · [Certificate](schemes_all_438/RECORD_15x28x31_m7134_ZT.json.gz) |
+| Matrix format | Catalog record | Zortex bound | Saved | Complete evidence |
+|---|---:|---:|---:|---|
+| 4 × 12 × 26 | 841 | **840** | 1 | [All 840 terms](docs/formulas/4x12x26.md) |
+| 16 × 18 × 19 | 3,204 | **3,144** | 60 | [Worked example](docs/examples/README.md#2-a-3144-product-ternary-algorithm) · [Decomposition](schemes_all_438/RECORD_16x18x19_m3144_ZT.json.gz) |
+| 15 × 28 × 31 | 7,266 | **7,134** | 132 | [Worked example](docs/examples/README.md#3-saving-132-products-in-one-format) · [Decomposition](schemes_all_438/RECORD_15x28x31_m7134_ZT.json.gz) |
 
-All three use only −1, 0 and +1 coefficients and hold over every commutative ring. The [coefficient identity](docs/PROOF.md#the-identity-that-proves-correctness) explains why a finite certificate proves correctness for every input.
+All three use only −1, 0, and +1 coefficients, so they hold over every commutative ring. The [coefficient identity proof](docs/PROOF.md#the-identity-that-proves-correctness) explains why checking the finite tensor decomposition proves correctness for every possible input matrix.
 
-## Verify one result
+## Verify a World Record in 30 Seconds
 
-Python 3.10 or later, standard library only:
+Python 3.10 or later, standard library only, zero dependencies:
 
 ```bash
 python3 verify_scheme.py schemes_all_438/RECORD_4x12x26_m840_ZT.json.gz
 ```
 
-Expected: `rank=840 exact_residual=0`. The verifier checks the complete identity with exact fractions. The verifier and this 21 KB certificate can also be [downloaded separately](docs/VERIFY.md#one-certificate).
+Expected: `rank=840 exact_residual=0`. The verifier checks all 1,557,504 scalar identities using exact rational fractions. The verifier and this 21 KB algorithm file can also be [downloaded standalone](docs/VERIFY.md#one-decomposition).
 
-## Verify the full collection
+## Verify All 499 Algorithms
 
 With GCC or Clang supporting `__int128`, plus zlib development headers:
 
@@ -38,20 +38,20 @@ With GCC or Clang supporting `__int128`, plus zlib development headers:
 python3 reproduce_world_records.py --all --jobs 2
 ```
 
-The [completed run](results/README.md) passed **499/499 certificates** and **17,033,363,120 scalar equations**. It also reproduced **517 improved catalog entries**, comprising the 438 explicit bounds and 79 constructive consequences. Running without `--all` checks the three featured certificates and reports that smaller coverage.
+The [completed run](results/README.md) passed **499/499 exact decompositions** and **17,033,363,120 scalar Brent equations** with zero mismatches. It also reproduced **517 improved catalog entries**: the 438 explicit world-record bounds plus 79 constructive closure consequences. Running without `--all` checks the three flagship algorithms and reports that subset.
 
-## Collection
+## Repository Contents
 
-| Object | Contents |
+| Artifact | Contents |
 |---|---|
-| [Certificates](docs/RESULTS.md) | All 499 complete coefficient arrays, compressed JSON |
-| [Manifest](all_438_certified_manifest.json) | Dimensions, ranks, domains, hashes and baseline comparisons |
-| [Readable formulas](docs/PROOF.md#read-the-coefficients) | Every term of the 840- and 895-product examples |
-| [Baseline](fmm_sota.json) | Immutable December 1, 2026 snapshot |
-| [Improved catalog](catalog/improved_ranks.json) | 517 improvements under constructive closure |
-| [Proof](docs/PROOF.md) | Identity, coefficient indexing and valid rings |
-| [Provenance](PROVENANCE.md) | Baseline attribution and immutable identifier |
+| [All 499 Algorithms](docs/RESULTS.md) | Complete coefficient arrays in compressed JSON |
+| [Manifest](all_438_certified_manifest.json) | Dimensions, ranks, coefficient rings, hashes, and baseline comparisons |
+| [Readable Formulas](docs/PROOF.md#read-the-coefficients) | Every term of the 840- and 895-product algorithms |
+| [Pinned Baseline](fmm_sota.json) | Immutable December 1, 2026 global catalog snapshot |
+| [Improved Catalog](catalog/improved_ranks.json) | 517 improved entries under deterministic constructive closure |
+| [Algebraic Proof](docs/PROOF.md) | Bilinear identity, coefficient indexing, and valid rings |
+| [Provenance](PROVENANCE.md) | Baseline attribution and immutable commit identifier |
 
-There are **209 formats with a ternary improvement**. Each listed rank is a constructive upper bound compared with the pinned catalog. Scalar-product counts are distinct from measured execution times.
+There are **209 matrix formats with a ternary (`{-1, 0, +1}`) world record**. Each listed rank is an exact constructive upper bound compared against the pinned December 1, 2026 catalog. Scalar multiplication counts are algebraic bounds and are distinct from wall-clock hardware timings.
 
 [SHA-256 file manifest](MANIFEST_SHA256.json)

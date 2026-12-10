@@ -2,15 +2,15 @@
 
 [Overview](../README.md) · [Proof](PROOF.md) · [Verify](VERIFY.md) · [Evidence](EVIDENCE.md)
 
-Each row links the complete primary coefficient certificate. The last column links an additional ternary variant when the best primary certificate uses other coefficients. Every rank in this table is an upper bound.
+Each row links the complete primary exact tensor decomposition. The last column links an additional ternary variant when the best primary decomposition uses other coefficients. Every rank in this table is an upper bound.
 
 Baseline: [December 1, 2026 FMM catalog](EVIDENCE.md#baseline-and-comparison). Source: [`all_438_certified_manifest.json`](../all_438_certified_manifest.json). Generate this page with `python3 scripts/build_result_index.py`.
 
-**438 primary certificates · 61 additional variants · 9,481 cumulative products saved.**
+**438 primary decompositions · 61 additional variants · 9,481 cumulative products saved.**
 
 `ZT` means coefficients −1, 0, +1; `Z` means integer; `Q` means rational. [Domains and notation](PROOF.md#what-the-result-establishes). The exponent column is the derived value $3\log(R)/\log(mnp)$.
 
-| Format | Baseline | New bound / certificate | Saved | Coefficients | Exponent | Extra ternary certificate |
+| Format | Baseline | New bound / decomposition | Saved | Coefficients | Exponent | Extra ternary decomposition |
 | :--- | ---: | ---: | ---: | :---: | ---: | :--- |
 | 3 × 20 × 26 | 1,152 | **[1,151](../schemes_all_438/RECORD_3x20x26_m1151_Z.json.gz)** | 1 | `Z` | 2.875937 | None |
 | 3 × 21 × 23 | 1,077 | **[1,076](../schemes_all_438/RECORD_3x21x23_m1076_Z.json.gz)** | 1 | `Z` | 2.877330 | None |
@@ -451,4 +451,4 @@ Baseline: [December 1, 2026 FMM catalog](EVIDENCE.md#baseline-and-comparison). S
 | 20 × 25 × 27 | 7,540 | **[7,500](../schemes_all_438/RECORD_20x25x27_m7500_ZT.json.gz)** | 40 | `ZT` | 2.814587 | None |
 | 20 × 28 × 31 | 9,525 | **[9,485](../schemes_all_438/RECORD_20x28x31_m9485_Z.json.gz)** | 40 | `Z` | 2.814240 | None |
 
-The [manifest](../all_438_certified_manifest.json) also records oriented dimensions, decompressed JSON hashes, compressed sizes, and equation counts. The [full verification record](../results/README.md) checks every linked certificate.
+The [manifest](../all_438_certified_manifest.json) also records oriented dimensions, decompressed JSON hashes, compressed sizes, and equation counts. The [full verification record](../results/README.md) checks every linked decomposition.
