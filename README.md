@@ -55,3 +55,7 @@ The [completed run](results/README.md) passed **499/499 exact decompositions** a
 There are **209 matrix formats with a ternary (`{-1, 0, +1}`) world record**. Each listed rank is an exact constructive upper bound compared against the pinned December 1, 2026 catalog. Scalar multiplication counts are algebraic bounds and are distinct from wall-clock hardware timings.
 
 [SHA-256 file manifest](MANIFEST_SHA256.json)
+
+## License
+
+All ZortexHQ-authored algorithms, tensor decompositions, documentation, and verification code in this repository are licensed under the [MIT License](LICENSE). Downstream repositories and catalogs may freely copy, redistribute, and incorporate the scheme files with attribution. The bundled reference catalog `fmm_sota.json` is an unmodified snapshot from [`sedoglavic/fmm_digest`](https://github.com/sedoglavic/fmm_digest) and retains its original provenance (see [PROVENANCE.md](PROVENANCE.md)).
