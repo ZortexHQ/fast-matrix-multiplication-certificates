@@ -1,6 +1,6 @@
 {
   "files": {
-    ".github/workflows/verify.yml": "436bd6fd8e33f78ad1bdbdc3de5d70e06350c98aaad066f35ff9268adeaa4bae",
+    ".github/workflows/verify.yml": "fc3bfec5684791c19fd6a6a1fcaef99e044de5ef3346f836737f1aca6c5d3a30",
     ".gitignore": "66ff13aa7feaa186fd57de921d6807e8927ecc877cb26ba562c0c78cff4b910e",
     "FMM_Paper.md": "da34ab194f1571cd2180dc40cb341c7484fc83811a8f18030fba47a4b17e3164",
     "LICENSE": "4917d8d09647d9c7bcb9bb48fb95e11b60fc7cb34c19b40ed77a5c2e129726f2",
@@ -11,7 +11,7 @@
     "docs/EVIDENCE.md": "e724aaf858fac10f9c27d69b4e96976df191ceca0aec32056694afaa8ca6b00f",
     "docs/PROOF.md": "66a037a7d75c21c361d6b4ced5910f721c1d2c08b7626c41127d288919180f36",
     "docs/RESULTS.md": "8e3f1cd2100024d4705d6a90697898d17992521fa401267f9fc697a9815aefd5",
-    "docs/VERIFY.md": "64f39f2c01788ec82272b9c9f01ce4906639da2670636069f9d581d675cc44bf",
+    "docs/VERIFY.md": "10e9cd1f8917063bc1af9f37d4c276262f81d4e02b38118c3d3275a7b4679b83",
     "docs/examples/README.md": "b77f2dc13e124cf86fe3be50e16ee041ff2cdfff53f3ac3f37b61c78078bb681",
     "docs/formulas/4x12x26.md": "5f2b25348f0e539eb352a925a8d849f0aa0b70599345a6f1586719fe428b9a35",
     "docs/formulas/4x12x28.md": "e7556aa16d4f002eb667d7c53180072475a72f6ec81a4e66ff916cf97b397906",
@@ -524,6 +524,8 @@
     "schemes_all_438/RECORD_9x31x32_m5076_Z.json.gz": "ba9308cb7f70645d9ea25964d849318a51ee335b2837de65eb384abef2dbce28",
     "scripts/build_result_index.py": "eb9a16bf353b925b4147bc9dfe5c56793c9092a8e72ffdda1158db1e31a92d67",
     "scripts/export_readable_formula.py": "3c835e636a0146a7ef7d14dbaeb3cca23ed109056d6e9738ae0f09fe80799730",
+    "tools/export_plinopt.py": "507bedadc0c35c794ae88140458c7f48c953e9d2cfe885a3559bdacd2a8c0d85",
+    "tools/test_export_plinopt.py": "47ad34fe9f2a9187817ad152c3b7aed052f918ea280a2ab30505794574fda80a",
     "verify_catalog.py": "1dcd538c74ccda111f6735a248d904e44cfaba5c9ed77044cc20f6d346da03a9",
     "verify_json_exact.cpp": "74c507b9bfb73f6747ed06a8baf12414567e54f107f3e3902c423c387704849f",
     "verify_manifest.py": "fb32c8080f5d707025f6607536c1b2f9b8b508bfc9e25c2dbf974f0c17579286",

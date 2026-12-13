@@ -18,6 +18,7 @@ jobs:
         shell: bash
         run: |
           set -o pipefail
+          python3 -m unittest tools/test_export_plinopt.py -v
           python3 reproduce_world_records.py --all --jobs 2 | tee verification.txt
           grep -F 'PASS: 499/499 selected certificates, 438 formats, 17,033,363,120 scalar equations' verification.txt >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4

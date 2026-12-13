@@ -75,3 +75,15 @@ python3 verify_catalog.py
 These commands respectively check one format and its variant, inventory and baseline comparisons, all input hashes and arithmetic bounds, and constructive catalog closure. Each reports its own scope. The full coefficient-identity check is the `--all` command.
 
 If the native compiler is unavailable, `verify_scheme.py` works directly on any selected decomposition. A nonzero residual or mismatched input produces a nonzero exit status. Verification uses local files and makes no network requests.
+
+## Independent check with PLinOpt `MMchecker`
+
+To export any certificate into 1-based row-major HM sparse matrices (`_L.sms`, `_R.sms`, `_P.sms`) for Jean-Guillaume Dumas's [PLinOpt](https://github.com/jgdumas/plinopt) verifier:
+
+```bash
+python3 tools/export_plinopt.py schemes_all_438/RECORD_4x12x26_m840_ZT.json.gz --out-dir /tmp/plinopt_sms
+# Inside a built jgdumas/plinopt checkout:
+./bin/MMchecker /tmp/plinopt_sms/4x12x26_840_{L,R,P}.sms
+```
+
+`tools/export_plinopt.py` uses only the Python standard library, transposes the cyclic trace output factor `w` (`j * m + i`) into PLinOpt's row-major product matrix `P` (`i * p + j`), and runs an exact rational `LRP2MM` + `MMchecker` self-check on the written `.sms` files before returning. Run `python3 -m unittest tools/test_export_plinopt.py` to test ternary (`ZT`), integer (`Z`), and rational (`Q`) exports offline.
