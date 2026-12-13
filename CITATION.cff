@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this corpus or paper, please cite it as below."
+title: "Explicit Bilinear Decompositions for 438 Improved Matrix Multiplication Rank Bounds"
+version: 3.0.0
+date-released: 2026-12-13
+doi: 10.5281/zenodo.25163424
+url: "https://zenodo.org/record/25163424"
+repository-code: "https://github.com/ZortexHQ/fast-matrix-multiplication-certificates"
+license: MIT
+authors:
+  - family-names: Tsang
+    given-names: KwunHei
+    affiliation: "Zortex Research"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25163424
+    description: "Zenodo permanent archive (PDF + ISSAC LaTeX source)"
