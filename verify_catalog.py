@@ -126,4 +126,29 @@ if __name__ == "__main__":
         raise ValueError("Catalog differs from closure of the certified ranks")
     if improvements != 517:
         raise ValueError(f"Expected 517 improvements, found {improvements}")
-    print("PASS: 517 improvements = 438 explicit + 79 constructive consequences.")
+    # Enforce zero dominated and zero tied primary certificates against constructive closure of other formats.
+    rk = [[[10**9] * 33 for _ in range(33)] for _ in range(33)]
+    for b in range(1, 33):
+        for c in range(1, 33):
+            for x, y, z in ((1,b,c),(1,c,b),(b,1,c),(b,c,1),(c,1,b),(c,b,1)):
+                rk[x][y][z] = b * c
+    for (a, b, c), v in expected.items():
+        for x, y, z in ((a,b,c),(a,c,b),(b,a,c),(b,c,a),(c,a,b),(c,b,a)):
+            rk[x][y][z] = v
+    for r in manifest:
+        a, b, c = sorted(r["format"])
+        best_other = 10**9
+        if a < 32: best_other = min(best_other, rk[a + 1][b][c])
+        if b < 32: best_other = min(best_other, rk[a][b + 1][c])
+        if c < 32: best_other = min(best_other, rk[a][b][c + 1])
+        for s in range(1, a // 2 + 1):
+            best_other = min(best_other, rk[s][b][c] + rk[a - s][b][c])
+        for s in range(1, b // 2 + 1):
+            best_other = min(best_other, rk[a][s][c] + rk[a][b - s][c])
+        for s in range(1, c // 2 + 1):
+            best_other = min(best_other, rk[a][b][s] + rk[a][b][c - s])
+        if r["new_rank"] >= best_other:
+            raise ValueError(
+                f"Primary certificate {(a, b, c)} rank={r['new_rank']} is dominated/tied by closure ({best_other})"
+            )
+    print(f"PASS: 517 improvements = {len(manifest)} irreducible explicit (all Z/ZT, 0 dominated, 0 tied) + {517 - len(manifest)} constructive consequences.")

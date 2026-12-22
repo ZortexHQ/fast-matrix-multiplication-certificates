@@ -6,14 +6,13 @@ This page connects each headline number to the actual object and the command tha
 
 | Claim | Primary evidence | Check |
 | :--- | :--- | :--- |
-| **438 explicit improved formats** | [Manifest](../all_438_certified_manifest.json), with one primary decomposition per format | `python3 verify_manifest.py --inventory-only` checks uniqueness and every strict comparison with the pinned baseline |
-| **499 complete coefficient files** | [Decomposition directory](RESULTS.md): 438 primary + 61 variants | The same command rejects missing, additional, or duplicate filenames |
-| **Every decomposition is a matrix multiplication identity** | [Complete coefficient arrays](RESULTS.md) and [proof criterion](PROOF.md) | `python3 reproduce_world_records.py --all --jobs 2` checks all coefficients, with exact arithmetic bounds and per-file hashes |
-| **209 formats admit a ternary improvement** | 148 primary `ZT` records + 61 additional `ZT` variants | Preflight classifies actual coefficients and compares them with manifest labels |
-| **9,481 products saved across 438 formats** | Sum of `sota_rank - new_rank` in the [manifest](../all_438_certified_manifest.json) | Inventory validation checks the constituent ranks and differences; this is a sum over distinct multiplication problems |
-| **517 improved catalog entries; 10,502 cumulative products saved** | [Updated table](../catalog/improved_ranks.json), [closure constructor](../verify_catalog.py) | Reproduction recalculates the table from the baseline + 438 explicit ranks, checks every resulting entry, and checks closure |
-| **17,033,363,120 scalar equations across 499 files** | Sum of $(mnp)^2$ for every primary and extra variant | Full native verification reports the equation count for each checked decomposition |
-| **15,869,717,677 scalar equations across 438 primary files** | Sum of `brent_equations_checked` in the manifest | This total excludes the 61 additional ternary variants |
+| **424 irreducible explicit pure-`Z`/`ZT` formats** | [Manifest](../all_438_certified_manifest.json), with one strictly irreducible primary decomposition per format (`0` `Q`, `0` dominated, `0` tied) | `python3 verify_manifest.py --inventory-only && python3 verify_catalog.py` checks uniqueness, pure-integer rings, strict irreducibility, and baseline comparison |
+| **482 complete pure-integer coefficient files** | [Decomposition directory](RESULTS.md): 424 irreducible primary + 58 additional ternary variants | `verify_manifest.py` rejects missing, additional, rational (`Q`), or duplicate filenames |
+| **Every decomposition is a universal-characteristic identity over $\mathbb{Z}$** | [Complete coefficient arrays](RESULTS.md) and [proof criterion](PROOF.md) | `python3 reproduce_world_records.py --all --jobs 2` checks all 482 files, exact arithmetic bounds, standalone C++ validation, and per-file hashes |
+| **205 formats admit a ternary (`ZT`) improvement** | 147 primary `ZT` records + 58 additional `ZT` variants | Preflight classifies actual coefficients and compares them with manifest labels |
+| **517 improved catalog entries over $\mathbb{Z}$; 10,502 cumulative products saved** | [Updated table](../catalog/improved_ranks.json), [closure constructor](../verify_catalog.py) | Reproduction recalculates the table from the baseline + 424 irreducible explicit ranks, checks every entry, and verifies zero closure violations, zero dominated entries, and zero ties |
+| **16,766,990,654 scalar equations across 482 files** | Sum of $(mnp)^2$ for every primary and extra variant | Full native verification reports the exact equation count for each checked decomposition |
+| **15,647,538,235 scalar equations across 424 primary files** | Sum of `brent_equations_checked` in the manifest | This total excludes the 58 additional ternary variants |
 
 ## Baseline and comparison
 

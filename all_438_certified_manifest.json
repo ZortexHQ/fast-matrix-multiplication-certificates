@@ -79,75 +79,6 @@
     "format": [
       3,
       21,
-      28
-    ],
-    "oriented_dims": [
-      3,
-      21,
-      28
-    ],
-    "sota_rank": 1304,
-    "new_rank": 1302,
-    "delta": -2,
-    "sota_exponent": 2.878742,
-    "new_exponent": 2.878126,
-    "ring": "Q",
-    "brent_equations_checked": 3111696,
-    "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_3x21x28_m1302_Q.json.gz",
-    "gzip_bytes": 45741,
-    "json_sha256": "0598f870089e7a1fce4fb4b6c6dc119bdcaa5fb2efd36111f27b603d4de62d1e"
-  },
-  {
-    "format": [
-      3,
-      21,
-      29
-    ],
-    "oriented_dims": [
-      3,
-      21,
-      29
-    ],
-    "sota_rank": 1356,
-    "new_rank": 1349,
-    "delta": -7,
-    "sota_exponent": 2.880911,
-    "new_exponent": 2.878844,
-    "ring": "Z",
-    "brent_equations_checked": 3337929,
-    "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_3x21x29_m1349_Z.json.gz",
-    "gzip_bytes": 37561,
-    "json_sha256": "f8383587c073e0ae246ce743b47c603b1e7f44ae122e224c467a139fb086124e"
-  },
-  {
-    "format": [
-      3,
-      21,
-      31
-    ],
-    "oriented_dims": [
-      3,
-      21,
-      31
-    ],
-    "sota_rank": 1447,
-    "new_rank": 1445,
-    "delta": -2,
-    "sota_exponent": 2.881271,
-    "new_exponent": 2.880724,
-    "ring": "Z",
-    "brent_equations_checked": 3814209,
-    "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_3x21x31_m1445_Z.json.gz",
-    "gzip_bytes": 41638,
-    "json_sha256": "8b870e6018b59b23b7bce3ff1f224789fdaed5c1380ecf6ed0b0d7228f4f35df"
-  },
-  {
-    "format": [
-      3,
-      21,
       32
     ],
     "oriented_dims": [
@@ -183,12 +114,12 @@
     "delta": -2,
     "sota_exponent": 2.87647,
     "new_exponent": 2.875864,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 3240000,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_3x24x25_m1320_Q.json.gz",
-    "gzip_bytes": 48106,
-    "json_sha256": "b80c7d6db2aa81c51732ef134c4608832b2c07e53164626d4f8497db75db7fc2"
+    "file": "schemes_all_438/RECORD_3x24x25_m1320_Z.json.gz",
+    "gzip_bytes": 41289,
+    "json_sha256": "3bb724f1542ea9a7f061ca1679e046941fbd0dba9b5af06f2868a9e2d5a4423f"
   },
   {
     "format": [
@@ -359,29 +290,6 @@
   {
     "format": [
       3,
-      29,
-      32
-    ],
-    "oriented_dims": [
-      3,
-      29,
-      32
-    ],
-    "sota_rank": 2032,
-    "new_rank": 2026,
-    "delta": -6,
-    "sota_exponent": 2.880907,
-    "new_exponent": 2.879788,
-    "ring": "ZT",
-    "brent_equations_checked": 7750656,
-    "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_3x29x32_m2026_ZT.json.gz",
-    "gzip_bytes": 63264,
-    "json_sha256": "4f1485bb55f0d60da58e9e4d415ededf4802e7aa899457dce1e41c1ff717e959"
-  },
-  {
-    "format": [
-      3,
       30,
       31
     ],
@@ -425,48 +333,18 @@
     "delta": -18,
     "sota_exponent": 2.881204,
     "new_exponent": 2.877967,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 8311689,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_3x31x31_m2085_Q.json.gz",
-    "gzip_bytes": 86229,
-    "json_sha256": "67ab4b4a73b0aa55a5663d6132e84a4a078bc7fb622d1a54efb2a569d5f4e245",
+    "file": "schemes_all_438/RECORD_3x31x31_m2085_Z.json.gz",
+    "gzip_bytes": 72087,
+    "json_sha256": "44663c4a0de243d6fc2b2d7441a483728e8e95d6de259b1eea7a283f91b0c3d1",
     "pure_zt_variant": {
       "rank_zt": 2096,
       "delta_zt": -7,
       "file_zt": "schemes_all_438/RECORD_3x31x31_m2096_ZT.json.gz",
       "gzip_bytes_zt": 66602,
       "json_sha256_zt": "eb35d468df5472e98c16d2cd6541a5dc8a1dbc967374de743ab2129223f4b658"
-    }
-  },
-  {
-    "format": [
-      3,
-      31,
-      32
-    ],
-    "oriented_dims": [
-      3,
-      31,
-      32
-    ],
-    "sota_rank": 2165,
-    "new_rank": 2153,
-    "delta": -12,
-    "sota_exponent": 2.880665,
-    "new_exponent": 2.878581,
-    "ring": "Z",
-    "brent_equations_checked": 8856576,
-    "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_3x31x32_m2153_Z.json.gz",
-    "gzip_bytes": 74542,
-    "json_sha256": "7b7b7686bd2a9be79c4426de72f619dd655246a415230f477051d799d3a7e0d8",
-    "pure_zt_variant": {
-      "rank_zt": 2157,
-      "delta_zt": -8,
-      "file_zt": "schemes_all_438/RECORD_3x31x32_m2157_ZT.json.gz",
-      "gzip_bytes_zt": 66801,
-      "json_sha256_zt": "a65d33d06e358a1ee968b169655d188823f1ce2fd1e1e56d76538df751479a30"
     }
   },
   {
@@ -676,12 +554,12 @@
     "delta": -4,
     "sota_exponent": 2.835918,
     "new_exponent": 2.834854,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 4981824,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_4x18x31_m1460_Q.json.gz",
-    "gzip_bytes": 62037,
-    "json_sha256": "e296cb704d79c517b2c195ff99424eebbedd187acc129a63d7f45d1bff2a1bb8"
+    "file": "schemes_all_438/RECORD_4x18x31_m1460_Z.json.gz",
+    "gzip_bytes": 55200,
+    "json_sha256": "628738be3e9339e758375e23d79b22f716bb165f8f0b67157dd19350593162b1"
   },
   {
     "format": [
@@ -906,12 +784,12 @@
     "delta": -6,
     "sota_exponent": 2.834222,
     "new_exponent": 2.83258,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 4769856,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_4x21x26_m1422_Q.json.gz",
-    "gzip_bytes": 61397,
-    "json_sha256": "160e9680e9110499974faea3e677c66c4bfd10cc6a262f06453cf4d110f26715"
+    "file": "schemes_all_438/RECORD_4x21x26_m1422_Z.json.gz",
+    "gzip_bytes": 53393,
+    "json_sha256": "08e953a175de45d9ee7eee7f764a4ad886caec623ab02fadb5fea6f905e3e080"
   },
   {
     "format": [
@@ -929,12 +807,12 @@
     "delta": -6,
     "sota_exponent": 2.834266,
     "new_exponent": 2.832689,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 5143824,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_4x21x27_m1474_Q.json.gz",
-    "gzip_bytes": 66187,
-    "json_sha256": "182a7321abe590a95335f3275766a4a4673b931d31c9494f2e00abfb5a4e694b"
+    "file": "schemes_all_438/RECORD_4x21x27_m1474_Z.json.gz",
+    "gzip_bytes": 57217,
+    "json_sha256": "3bf11651ff3e06d5e2419912fff3065076e509d74b3c109c52589ee0631d988c"
   },
   {
     "format": [
@@ -952,12 +830,12 @@
     "delta": -8,
     "sota_exponent": 2.836358,
     "new_exponent": 2.83442,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 5934096,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_4x21x29_m1584_Q.json.gz",
-    "gzip_bytes": 80899,
-    "json_sha256": "aa392142d7329b06014f9ba546db1def65531d9f97689d85b2b41ae159f46837"
+    "file": "schemes_all_438/RECORD_4x21x29_m1584_Z.json.gz",
+    "gzip_bytes": 71974,
+    "json_sha256": "8ba0fee9051ccf54a089e386f64b4e833184636651ecd072336c9cf5fbe5d183"
   },
   {
     "format": [
@@ -975,12 +853,12 @@
     "delta": -15,
     "sota_exponent": 2.838911,
     "new_exponent": 2.835544,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 6780816,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_4x21x31_m1692_Q.json.gz",
-    "gzip_bytes": 98337,
-    "json_sha256": "fb04826a1a0fb3e01ab59bdef9ca005c7750e5b365e28d70a8c44cac9dde9aba",
+    "file": "schemes_all_438/RECORD_4x21x31_m1692_Z.json.gz",
+    "gzip_bytes": 87660,
+    "json_sha256": "3b2a0cbd674c36661ac5d7568d30ff5ac7fa2d780054cefc0baa859c26b94cd2",
     "pure_zt_variant": {
       "rank_zt": 1698,
       "delta_zt": -9,
@@ -1051,12 +929,12 @@
     "delta": -4,
     "sota_exponent": 2.835479,
     "new_exponent": 2.834441,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 5234944,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_4x22x26_m1493_Q.json.gz",
-    "gzip_bytes": 77480,
-    "json_sha256": "5aa2e9af3a3e5b1a24712326839d30661c651d9c40d5b6bdd4466cba155823fb"
+    "file": "schemes_all_438/RECORD_4x22x26_m1493_Z.json.gz",
+    "gzip_bytes": 67253,
+    "json_sha256": "322bb7c42dbcb363743aa39e156b0df86f85d4a671677942204a21bb5274a2ab"
   },
   {
     "format": [
@@ -1074,12 +952,12 @@
     "delta": -7,
     "sota_exponent": 2.83663,
     "new_exponent": 2.83489,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 5645376,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_4x22x27_m1549_Q.json.gz",
-    "gzip_bytes": 73248,
-    "json_sha256": "20af02ceb9a0f847ee36b3fe94451647dccee856d12eb7d40efccf1a261dfbd5"
+    "file": "schemes_all_438/RECORD_4x22x27_m1549_Z.json.gz",
+    "gzip_bytes": 64658,
+    "json_sha256": "dafe014916da720fcff1bcc2014acdbb72f8539da7c0023a1c224c9b30d48181"
   },
   {
     "format": [
@@ -1097,12 +975,12 @@
     "delta": -10,
     "sota_exponent": 2.835331,
     "new_exponent": 2.83293,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 6071296,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_4x22x28_m1595_Q.json.gz",
-    "gzip_bytes": 76626,
-    "json_sha256": "ad95f01925f002e699f44142c41837e5743c8311b577b9c919927abae38d3425"
+    "file": "schemes_all_438/RECORD_4x22x28_m1595_Z.json.gz",
+    "gzip_bytes": 67843,
+    "json_sha256": "1e690a1023aaa2ba8513bc4fd06e27e576129434eceac921fa85d0539afb9a5b"
   },
   {
     "format": [
@@ -1120,12 +998,12 @@
     "delta": -7,
     "sota_exponent": 2.838523,
     "new_exponent": 2.83703,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 7441984,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_4x22x31_m1775_Q.json.gz",
-    "gzip_bytes": 108197,
-    "json_sha256": "aed416570f805af0c7e83af444383efb2f8b3de521022ec7775999b3d78acda0"
+    "file": "schemes_all_438/RECORD_4x22x31_m1775_Z.json.gz",
+    "gzip_bytes": 96989,
+    "json_sha256": "097618a34e8acb6f5b7ed6027ba44723bd2037c6e2f67fb0c87e760675653e53"
   },
   {
     "format": [
@@ -1166,12 +1044,12 @@
     "delta": -3,
     "sota_exponent": 2.834679,
     "new_exponent": 2.833935,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 5721664,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_4x23x26_m1555_Q.json.gz",
-    "gzip_bytes": 74685,
-    "json_sha256": "0ff09682ef858f340f5fec99ee2e5fbba1edfaa9b4cd7309096a4e25cc32c2c9"
+    "file": "schemes_all_438/RECORD_4x23x26_m1555_Z.json.gz",
+    "gzip_bytes": 66021,
+    "json_sha256": "06c81117198785e9e9d4a79d1c03c32d167e8519ddbf7f6e1fc69e6af5ebc544"
   },
   {
     "format": [
@@ -1189,12 +1067,12 @@
     "delta": -7,
     "sota_exponent": 2.835969,
     "new_exponent": 2.834307,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 6170256,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_4x23x27_m1613_Q.json.gz",
-    "gzip_bytes": 79317,
-    "json_sha256": "0857fd6f03a7a16b84456fb2840c9531cc160541a550a14272ed0f89d1fcad71"
+    "file": "schemes_all_438/RECORD_4x23x27_m1613_Z.json.gz",
+    "gzip_bytes": 70444,
+    "json_sha256": "b1890765ff138d4531580dcf7ff57bdb05abac0dbcb4128912542f8569a24ce0"
   },
   {
     "format": [
@@ -1212,12 +1090,12 @@
     "delta": -7,
     "sota_exponent": 2.837018,
     "new_exponent": 2.835483,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 7118224,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_4x23x29_m1731_Q.json.gz",
-    "gzip_bytes": 94555,
-    "json_sha256": "97cc18e610fa0adb2ff91b772e5e26d297ea069c13424a03847cf3f830427962",
+    "file": "schemes_all_438/RECORD_4x23x29_m1731_Z.json.gz",
+    "gzip_bytes": 84438,
+    "json_sha256": "fbb056bb3c046aa3eb1a93d508bd300ea1c25826a664f2c0be71e4e63ab83d59",
     "pure_zt_variant": {
       "rank_zt": 1736,
       "delta_zt": -2,
@@ -1242,12 +1120,12 @@
     "delta": -17,
     "sota_exponent": 2.839425,
     "new_exponent": 2.835968,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 8133904,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_4x23x31_m1846_Q.json.gz",
-    "gzip_bytes": 116084,
-    "json_sha256": "f33cdeb34b911ab62370efa51a4a2fc1cd65787031433d9d23696061a1b173d5",
+    "file": "schemes_all_438/RECORD_4x23x31_m1846_Z.json.gz",
+    "gzip_bytes": 104770,
+    "json_sha256": "6d79787b1ea5af3f214fa9dc2b204def8d0c8edb9b8bb8f1331ac19b640ba4da",
     "pure_zt_variant": {
       "rank_zt": 1848,
       "delta_zt": -15,
@@ -1355,12 +1233,12 @@
     "delta": -2,
     "sota_exponent": 2.833022,
     "new_exponent": 2.832619,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 8479744,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_4x26x28_m1866_Q.json.gz",
-    "gzip_bytes": 121297,
-    "json_sha256": "b220785f3a04406b2eaa3431910e9aeb3d5d369791a5723809f4ba44ddd27290"
+    "file": "schemes_all_438/RECORD_4x26x28_m1866_Z.json.gz",
+    "gzip_bytes": 110335,
+    "json_sha256": "55413f7abace17b5776a88c81613421ee3bb3ecf1925888fba308c2d4c7ce332"
   },
   {
     "format": [
@@ -1491,12 +1369,12 @@
     "delta": -14,
     "sota_exponent": 2.836937,
     "new_exponent": 2.834142,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 8503056,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_4x27x27_m1876_Q.json.gz",
-    "gzip_bytes": 130386,
-    "json_sha256": "1923362eaa8724cc2c9ee4d938099cef7e1f805df0daffbdc89d6dc24a61c594"
+    "file": "schemes_all_438/RECORD_4x27x27_m1876_Z.json.gz",
+    "gzip_bytes": 118930,
+    "json_sha256": "de878143c8b2656bdaff58261c98153bde98ccea4d79b6d6b5e231bb903f95c9"
   },
   {
     "format": [
@@ -1862,12 +1740,12 @@
     "delta": -52,
     "sota_exponent": 2.836738,
     "new_exponent": 2.828951,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 14776336,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_4x31x31_m2401_Q.json.gz",
-    "gzip_bytes": 123809,
-    "json_sha256": "10beadda7688d5546538fcc33c27217d8d5d86df42f57a3e1e3c77391f230887",
+    "file": "schemes_all_438/RECORD_4x31x31_m2401_Z.json.gz",
+    "gzip_bytes": 106271,
+    "json_sha256": "deaffdb2ea3b4fc6c5711bbefa6341f41c25a4b4e9167ee394342f7b6e526749",
     "pure_zt_variant": {
       "rank_zt": 2429,
       "delta_zt": -24,
@@ -1892,12 +1770,12 @@
     "delta": -31,
     "sota_exponent": 2.835482,
     "new_exponent": 2.830999,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 15745024,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_4x31x32_m2488_Q.json.gz",
-    "gzip_bytes": 144521,
-    "json_sha256": "f175fbfa858892ed34355d0cfeac8d50f3843aac537f70f9256c8f9848c9bf28",
+    "file": "schemes_all_438/RECORD_4x31x32_m2488_Z.json.gz",
+    "gzip_bytes": 125359,
+    "json_sha256": "ae9dd6bcfdee8eae91ca85d1528224fb6e0917def08d67f8dec263612cddc4d8",
     "pure_zt_variant": {
       "rank_zt": 2507,
       "delta_zt": -12,
@@ -1905,29 +1783,6 @@
       "gzip_bytes_zt": 94513,
       "json_sha256_zt": "8975687ef7666752ed3f69a9deb4c89f8ee2a15eb6208540367e073eb0953490"
     }
-  },
-  {
-    "format": [
-      4,
-      32,
-      32
-    ],
-    "oriented_dims": [
-      4,
-      32,
-      32
-    ],
-    "sota_rank": 2595,
-    "new_rank": 2584,
-    "delta": -11,
-    "sota_exponent": 2.83538,
-    "new_exponent": 2.833848,
-    "ring": "Z",
-    "brent_equations_checked": 16777216,
-    "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_4x32x32_m2584_Z.json.gz",
-    "gzip_bytes": 132242,
-    "json_sha256": "73869ba795a4581684a9df1458bec81d6538eacf493df5db612c121219bfeea4"
   },
   {
     "format": [
@@ -2534,12 +2389,12 @@
     "delta": -3,
     "sota_exponent": 2.842653,
     "new_exponent": 2.841995,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 6890625,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_5x21x25_m1734_Q.json.gz",
-    "gzip_bytes": 64680,
-    "json_sha256": "bef6a19fc0c729518ca04dc66b44d9d605b8243a38bc5e62085106f84edb045e"
+    "file": "schemes_all_438/RECORD_5x21x25_m1734_Z.json.gz",
+    "gzip_bytes": 55859,
+    "json_sha256": "aedf0e20b83439bdd5e0969629204ff11b2e577f01f1691f0ae1c56675b42ec2"
   },
   {
     "format": [
@@ -2557,12 +2412,12 @@
     "delta": -14,
     "sota_exponent": 2.843834,
     "new_exponent": 2.841114,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 8643600,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_5x21x28_m1926_Q.json.gz",
-    "gzip_bytes": 83924,
-    "json_sha256": "6e8490248f6aa7c0e7855b15678efc818cf82bd789ad4ad9b0da70c38de16c8e"
+    "file": "schemes_all_438/RECORD_5x21x28_m1926_Z.json.gz",
+    "gzip_bytes": 74045,
+    "json_sha256": "c2c73e7cc5bfe73340c3aa50853dc5bc951cf0fb41e82b758e5ffd895c8a2723"
   },
   {
     "format": [
@@ -3128,12 +2983,12 @@
     "delta": -43,
     "sota_exponent": 2.850818,
     "new_exponent": 2.844944,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 16240900,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_5x26x31_m2624_Q.json.gz",
-    "gzip_bytes": 104299,
-    "json_sha256": "6ac4e80308a7641be972194d20a7ac11961731c41cc6689b648d32b79623fa3c",
+    "file": "schemes_all_438/RECORD_5x26x31_m2624_Z.json.gz",
+    "gzip_bytes": 89585,
+    "json_sha256": "b7163d684a560ffb038f26126904a29d78dc23e8ab061fd70d6ba6b3682f4398",
     "pure_zt_variant": {
       "rank_zt": 2648,
       "delta_zt": -19,
@@ -3188,12 +3043,12 @@
     "delta": -5,
     "sota_exponent": 2.847592,
     "new_exponent": 2.84683,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 13286025,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_5x27x27_m2398_Q.json.gz",
-    "gzip_bytes": 136752,
-    "json_sha256": "3f9887e4976b6771613c8c7cf42ebff8a4f429be4fd4e1c61eba7c711419b975"
+    "file": "schemes_all_438/RECORD_5x27x27_m2398_Z.json.gz",
+    "gzip_bytes": 122860,
+    "json_sha256": "320858cdf711af21c6a6df292d5b103e68e113e8e26b9baa7b0bddfa947559ee"
   },
   {
     "format": [
@@ -3294,12 +3149,12 @@
     "delta": -51,
     "sota_exponent": 2.843907,
     "new_exponent": 2.837104,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 17640000,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_5x28x30_m2670_Q.json.gz",
-    "gzip_bytes": 186407,
-    "json_sha256": "de45be2b6ed4b8deac822a8bea068f376a8ac9e75d7c0bbe58ee556fc29ad793"
+    "file": "schemes_all_438/RECORD_5x28x30_m2670_Z.json.gz",
+    "gzip_bytes": 135062,
+    "json_sha256": "848b543e50d96fc159edc5679a9d6952a6b52859d2c4b0f5ba1ae2b4ae351121"
   },
   {
     "format": [
@@ -3323,29 +3178,6 @@
     "file": "schemes_all_438/RECORD_5x28x31_m2799_Z.json.gz",
     "gzip_bytes": 128344,
     "json_sha256": "de6bc2361716b5d77d67c5be740fc3c01ab882bb4ddb7a83eb6b7c3006590fe3"
-  },
-  {
-    "format": [
-      5,
-      28,
-      32
-    ],
-    "oriented_dims": [
-      5,
-      28,
-      32
-    ],
-    "sota_rank": 2896,
-    "new_rank": 2890,
-    "delta": -6,
-    "sota_exponent": 2.844318,
-    "new_exponent": 2.843578,
-    "ring": "Q",
-    "brent_equations_checked": 20070400,
-    "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_5x28x32_m2890_Q.json.gz",
-    "gzip_bytes": 196620,
-    "json_sha256": "7ae5f6792eb6172aa48ea96cc72936024fbb6769eed1c77cef1770cf5d74b895"
   },
   {
     "format": [
@@ -3455,35 +3287,12 @@
     "delta": -54,
     "sota_exponent": 2.849897,
     "new_exponent": 2.843766,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 23088025,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_5x31x31_m3090_Q.json.gz",
-    "gzip_bytes": 154589,
-    "json_sha256": "ff12ff0fd1e4e5e384aa96fdeba6360b26fd76d503bbe396bc7b1fe09aa9627c"
-  },
-  {
-    "format": [
-      5,
-      31,
-      32
-    ],
-    "oriented_dims": [
-      5,
-      31,
-      32
-    ],
-    "sota_rank": 3232,
-    "new_rank": 3202,
-    "delta": -30,
-    "sota_exponent": 2.848996,
-    "new_exponent": 2.845709,
-    "ring": "Z",
-    "brent_equations_checked": 24601600,
-    "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_5x31x32_m3202_Z.json.gz",
-    "gzip_bytes": 156583,
-    "json_sha256": "a3ccac287e1246c62239e0b0a39e44c7ba43052c40ef4023948b0526d8eb1c27"
+    "file": "schemes_all_438/RECORD_5x31x31_m3090_Z.json.gz",
+    "gzip_bytes": 131645,
+    "json_sha256": "62d74baeea1a74ea1dba731412409573d677d2e3e4cc6e2c9c4ba1be710804b5"
   },
   {
     "format": [
@@ -3969,29 +3778,6 @@
   {
     "format": [
       6,
-      23,
-      32
-    ],
-    "oriented_dims": [
-      6,
-      23,
-      32
-    ],
-    "sota_rank": 2695,
-    "new_rank": 2693,
-    "delta": -2,
-    "sota_exponent": 2.823483,
-    "new_exponent": 2.823217,
-    "ring": "Z",
-    "brent_equations_checked": 19501056,
-    "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_6x23x32_m2693_Z.json.gz",
-    "gzip_bytes": 108990,
-    "json_sha256": "6a8ba5424a3db0b715364cdf55e09c82558a1bf93000da0686aad53efa83d555"
-  },
-  {
-    "format": [
-      6,
       24,
       31
     ],
@@ -4210,12 +3996,12 @@
     "delta": -36,
     "sota_exponent": 2.822407,
     "new_exponent": 2.818362,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 27123264,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_6x28x31_m3102_Q.json.gz",
-    "gzip_bytes": 227011,
-    "json_sha256": "226dc67c2958e14014de9f2a0bdca5afed8e71d5d3cb9fc896d84b40c4b9d1c1"
+    "file": "schemes_all_438/RECORD_6x28x31_m3102_Z.json.gz",
+    "gzip_bytes": 188086,
+    "json_sha256": "deedc50b26af8bc732abfef7d0d582e759edc88ed24822f24226d7314cf48ad7"
   },
   {
     "format": [
@@ -4279,12 +4065,12 @@
     "delta": -31,
     "sota_exponent": 2.828242,
     "new_exponent": 2.82517,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 33246756,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_6x31x31_m3481_Q.json.gz",
-    "gzip_bytes": 176884,
-    "json_sha256": "67e1e35e3f1e5869969cca8f651ed8359bee34a53341904541799113f57bda66"
+    "file": "schemes_all_438/RECORD_6x31x31_m3481_Z.json.gz",
+    "gzip_bytes": 151900,
+    "json_sha256": "f7e33a8e72df0677d74c4893c5a2c25d2511a1dbafa15b90a55878105dc79fa7"
   },
   {
     "format": [
@@ -4613,36 +4399,6 @@
       "file_zt": "schemes_all_438/RECORD_7x18x31_m2458_ZT.json.gz",
       "gzip_bytes_zt": 94361,
       "json_sha256_zt": "87cb07856b05431bfe6fc4083715b93edbed4b8910ee38ac63be4e9e87ad4c06"
-    }
-  },
-  {
-    "format": [
-      7,
-      18,
-      32
-    ],
-    "oriented_dims": [
-      7,
-      18,
-      32
-    ],
-    "sota_rank": 2544,
-    "new_rank": 2531,
-    "delta": -13,
-    "sota_exponent": 2.833586,
-    "new_exponent": 2.831734,
-    "ring": "Z",
-    "brent_equations_checked": 16257024,
-    "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_7x18x32_m2531_Z.json.gz",
-    "gzip_bytes": 99393,
-    "json_sha256": "ce9be900f64a4e7335b80a2ca42555c5c0ae9a38492c529188909f1ac362a757",
-    "pure_zt_variant": {
-      "rank_zt": 2533,
-      "delta_zt": -11,
-      "file_zt": "schemes_all_438/RECORD_7x18x32_m2533_ZT.json.gz",
-      "gzip_bytes_zt": 96742,
-      "json_sha256_zt": "11ec90a3acf567f2035494bcd96713af0bb2df5b7fefdf9e7348a67c31f12dba"
     }
   },
   {
@@ -4995,12 +4751,12 @@
     "delta": -39,
     "sota_exponent": 2.833624,
     "new_exponent": 2.828553,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 19448100,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_7x21x30_m2730_Q.json.gz",
-    "gzip_bytes": 193120,
-    "json_sha256": "a3797a2410bc1be0fde98514137b83b6096744a6d29588700a23d1e4d3764b5c"
+    "file": "schemes_all_438/RECORD_7x21x30_m2730_Z.json.gz",
+    "gzip_bytes": 135331,
+    "json_sha256": "7e71a8982a14ed67a0d02fa6fc58ebccca585465d420739acc38e5030ac80200"
   },
   {
     "format": [
@@ -5146,36 +4902,6 @@
     "file": "schemes_all_438/RECORD_7x24x25_m2594_Z.json.gz",
     "gzip_bytes": 109080,
     "json_sha256": "870c04e336d638bda9e7597d5634eb5ff12639d54e4a3073192e6fd669a83fc2"
-  },
-  {
-    "format": [
-      7,
-      24,
-      26
-    ],
-    "oriented_dims": [
-      7,
-      24,
-      26
-    ],
-    "sota_rank": 2732,
-    "new_rank": 2728,
-    "delta": -4,
-    "sota_exponent": 2.832044,
-    "new_exponent": 2.83152,
-    "ring": "Z",
-    "brent_equations_checked": 19079424,
-    "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_7x24x26_m2728_Z.json.gz",
-    "gzip_bytes": 114399,
-    "json_sha256": "e43f2e92226f934576d636867ba293cd1ce20ba0e18161bc59e4f9eb6bc304f0",
-    "pure_zt_variant": {
-      "rank_zt": 2730,
-      "delta_zt": -2,
-      "file_zt": "schemes_all_438/RECORD_7x24x26_m2730_ZT.json.gz",
-      "gzip_bytes_zt": 111398,
-      "json_sha256_zt": "06ad914b639ed6c6d2d77d51c9faab3be2ec42cf7fd5304b582173f2f5314709"
-    }
   },
   {
     "format": [
@@ -5384,12 +5110,12 @@
     "delta": -7,
     "sota_exponent": 2.834824,
     "new_exponent": 2.8341,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 29430625,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_7x25x31_m3372_Q.json.gz",
-    "gzip_bytes": 188961,
-    "json_sha256": "6d11695ddfdc416419a7fb8642c920e7c72f351695b18bacea611dc0d39757ed"
+    "file": "schemes_all_438/RECORD_7x25x31_m3372_Z.json.gz",
+    "gzip_bytes": 158912,
+    "json_sha256": "201eae7063c8b6c74cdb7c7d6c5b29c2386ec99f1e31291b12e85c505ee7acec"
   },
   {
     "format": [
@@ -5476,12 +5202,12 @@
     "delta": -53,
     "sota_exponent": 2.835195,
     "new_exponent": 2.830313,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 36917776,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_7x28x31_m3712_Q.json.gz",
-    "gzip_bytes": 266352,
-    "json_sha256": "610767978baa2f59f1f03d930d75eff7b57cfacac8be5868bbbf0a50786bf700"
+    "file": "schemes_all_438/RECORD_7x28x31_m3712_Z.json.gz",
+    "gzip_bytes": 227140,
+    "json_sha256": "97542a9ee1e18590aa03d9da3d6c415c4ea7b8b5b647d31a1c06aad862547228"
   },
   {
     "format": [
@@ -5614,12 +5340,12 @@
     "delta": -2,
     "sota_exponent": 2.836494,
     "new_exponent": 2.836331,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 45252529,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_7x31x31_m4159_Q.json.gz",
-    "gzip_bytes": 206918,
-    "json_sha256": "5e67bc1c2c03240403df02a70630d5636008dbaff174cc7fb8091116beec874e"
+    "file": "schemes_all_438/RECORD_7x31x31_m4159_Z.json.gz",
+    "gzip_bytes": 176280,
+    "json_sha256": "3e0370270a3740ac28da581e2854ed517db186ff537490cd4b51a41c926985a3"
   },
   {
     "format": [
@@ -6150,12 +5876,12 @@
     "delta": -29,
     "sota_exponent": 2.82525,
     "new_exponent": 2.82166,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 22202944,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_8x19x31_m2850_Q.json.gz",
-    "gzip_bytes": 163404,
-    "json_sha256": "0591002f92f138211a1ec0e7f00e01229a70283beee4f1caa18032f8ba23288f",
+    "file": "schemes_all_438/RECORD_8x19x31_m2850_Z.json.gz",
+    "gzip_bytes": 136543,
+    "json_sha256": "ba083c91d71624d2a3d130160eca38c1ad27395f6ca637af87e326776e024873",
     "pure_zt_variant": {
       "rank_zt": 2870,
       "delta_zt": -9,
@@ -6272,12 +5998,12 @@
     "delta": -24,
     "sota_exponent": 2.821064,
     "new_exponent": 2.818362,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 27123264,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_8x21x31_m3102_Q.json.gz",
-    "gzip_bytes": 207545,
-    "json_sha256": "3341e03fcc39cfa6c0b1a73fed031edac01732a2893508daca6b682f38c4c659"
+    "file": "schemes_all_438/RECORD_8x21x31_m3102_Z.json.gz",
+    "gzip_bytes": 172424,
+    "json_sha256": "3bf49dd49fafa6b4eafdcdc4369ac60f883445fc7637b7b09e05bfa4ed7b7aca"
   },
   {
     "format": [
@@ -6397,29 +6123,6 @@
   {
     "format": [
       9,
-      10,
-      31
-    ],
-    "oriented_dims": [
-      9,
-      10,
-      31
-    ],
-    "sota_rank": 1761,
-    "new_rank": 1755,
-    "delta": -6,
-    "sota_exponent": 2.826,
-    "new_exponent": 2.82471,
-    "ring": "Q",
-    "brent_equations_checked": 7784100,
-    "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_9x10x31_m1755_Q.json.gz",
-    "gzip_bytes": 66891,
-    "json_sha256": "8bdc17e2986e1f4829729d6c5200d50d56b6406cbec3d3fe515a66cb55b4830a"
-  },
-  {
-    "format": [
-      9,
       13,
       31
     ],
@@ -6456,12 +6159,12 @@
     "delta": -3,
     "sota_exponent": 2.824346,
     "new_exponent": 2.823583,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 5731236,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_9x14x19_m1515_Q.json.gz",
-    "gzip_bytes": 55941,
-    "json_sha256": "e9c1a548f81b61f43cf750e26d3c0c041dcfcba901add536825c652661b35040"
+    "file": "schemes_all_438/RECORD_9x14x19_m1515_Z.json.gz",
+    "gzip_bytes": 46108,
+    "json_sha256": "d1a3d75e914017cb9bf1fde8266536e3f6d07e3de8cd277a6fa24612f18d9822"
   },
   {
     "format": [
@@ -6700,12 +6403,12 @@
     "delta": -12,
     "sota_exponent": 2.817976,
     "new_exponent": 2.816702,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 30735936,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_9x22x28_m3274_Q.json.gz",
-    "gzip_bytes": 170214,
-    "json_sha256": "67651b4b2cacde00738b16d9318ec7e857c0ed155e77de25b895ecfa9e3200c5"
+    "file": "schemes_all_438/RECORD_9x22x28_m3274_Z.json.gz",
+    "gzip_bytes": 151528,
+    "json_sha256": "1fb818d8f1e879329960629175b2e6538f2b3ef24927ffb524d8f7fd5212f8d9"
   },
   {
     "format": [
@@ -6792,12 +6495,12 @@
     "delta": -21,
     "sota_exponent": 2.814613,
     "new_exponent": 2.812464,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 33593616,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_9x23x28_m3372_Q.json.gz",
-    "gzip_bytes": 183316,
-    "json_sha256": "fd2a6dfa334b2a68c74d35ddc47bfe87ec331ed6de11c095dcb620bace33fb2f"
+    "file": "schemes_all_438/RECORD_9x23x28_m3372_Z.json.gz",
+    "gzip_bytes": 160343,
+    "json_sha256": "be23bb491531ab32318c195fb4068a1e4175afb7e2bd072aaeb1acacc88a18e4"
   },
   {
     "format": [
@@ -6936,29 +6639,6 @@
     "file": "schemes_all_438/RECORD_9x25x25_m3289_Z.json.gz",
     "gzip_bytes": 189104,
     "json_sha256": "688d3a8be9b6af03392243726e4314922182d56211ed316fff8c21a5b3604cf6"
-  },
-  {
-    "format": [
-      9,
-      25,
-      26
-    ],
-    "oriented_dims": [
-      9,
-      25,
-      26
-    ],
-    "sota_rank": 3456,
-    "new_rank": 3436,
-    "delta": -20,
-    "sota_exponent": 2.817967,
-    "new_exponent": 2.81596,
-    "ring": "Q",
-    "brent_equations_checked": 34222500,
-    "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_9x25x26_m3436_Q.json.gz",
-    "gzip_bytes": 164562,
-    "json_sha256": "c93249721bb368c887e34626e69822d8bf2dcd20dcef92deb4942aba69bbd271"
   },
   {
     "format": [
@@ -7114,12 +6794,12 @@
     "delta": -6,
     "sota_exponent": 2.816006,
     "new_exponent": 2.81549,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 46294416,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_9x27x28_m3954_Q.json.gz",
-    "gzip_bytes": 250865,
-    "json_sha256": "b42b18d26e18e04f6ae7e8fb784dee54c35e79b7607133a7a2360f70a0aa5342"
+    "file": "schemes_all_438/RECORD_9x27x28_m3954_Z.json.gz",
+    "gzip_bytes": 213261,
+    "json_sha256": "5591e6e96d3f44781ac29ab73f96cc12ca438d11507cf608a2fae57aa87ca168"
   },
   {
     "format": [
@@ -7137,12 +6817,12 @@
     "delta": -27,
     "sota_exponent": 2.813389,
     "new_exponent": 2.811215,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 53406864,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_9x28x29_m4175_Q.json.gz",
-    "gzip_bytes": 285007,
-    "json_sha256": "717f691a41e55c3023795ee370ec25b267e277f979367ebe2beab22b3e724d26"
+    "file": "schemes_all_438/RECORD_9x28x29_m4175_Z.json.gz",
+    "gzip_bytes": 245425,
+    "json_sha256": "2ab8c3278f3e0ae4184e25c6a92d32f0966d105bdb6e96228370f7a46d19d0e7"
   },
   {
     "format": [
@@ -7183,12 +6863,12 @@
     "delta": -60,
     "sota_exponent": 2.821596,
     "new_exponent": 2.817037,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 57289761,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_9x29x29_m4390_Q.json.gz",
-    "gzip_bytes": 282427,
-    "json_sha256": "b760597e2f10f384d55b7ca7cdb990785c3b576cfaccf823611750764ac04bd5"
+    "file": "schemes_all_438/RECORD_9x29x29_m4390_Z.json.gz",
+    "gzip_bytes": 240906,
+    "json_sha256": "538ec45fb776b84a9d451643e5aed8e3656c7d9d023750442ae1cfde3a6251f2"
   },
   {
     "format": [
@@ -7229,12 +6909,12 @@
     "delta": -79,
     "sota_exponent": 2.822926,
     "new_exponent": 2.817342,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 65464281,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_9x29x31_m4678_Q.json.gz",
-    "gzip_bytes": 282236,
-    "json_sha256": "04cc2336633d46d7b6a4768583155bece35c47332c0b925b2092cf563e2186d7"
+    "file": "schemes_all_438/RECORD_9x29x31_m4678_Z.json.gz",
+    "gzip_bytes": 234508,
+    "json_sha256": "775972d15fbd32ed6552d560950ac12a590edc8ee7e087f1e82ec169cb332aed"
   },
   {
     "format": [
@@ -7275,12 +6955,12 @@
     "delta": -58,
     "sota_exponent": 2.81601,
     "new_exponent": 2.811981,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 70056900,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_9x30x31_m4752_Q.json.gz",
-    "gzip_bytes": 292126,
-    "json_sha256": "33ed6c73b83778be76e2d06be4bcf134741aad141814fa2c85e3fecac0b68246"
+    "file": "schemes_all_438/RECORD_9x30x31_m4752_Z.json.gz",
+    "gzip_bytes": 241161,
+    "json_sha256": "7c0b4c309cf16e5b3786ac66aceffcb51b7052f0bbf3e3d99535754b14721660"
   },
   {
     "format": [
@@ -7298,12 +6978,12 @@
     "delta": -97,
     "sota_exponent": 2.823898,
     "new_exponent": 2.817518,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 74805201,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_9x31x31_m4983_Q.json.gz",
-    "gzip_bytes": 336493,
-    "json_sha256": "459ca96687a97a477d675b58d71ad51b47389f02d642ef09aad69898cc197636"
+    "file": "schemes_all_438/RECORD_9x31x31_m4983_Z.json.gz",
+    "gzip_bytes": 285206,
+    "json_sha256": "6760d387322935783e01ab76815cda978b3c2ebb92c3f6aa08838b4bd7affd13"
   },
   {
     "format": [
@@ -7643,12 +7323,12 @@
     "delta": -17,
     "sota_exponent": 2.818716,
     "new_exponent": 2.816915,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 30735936,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_11x18x28_m3276_Q.json.gz",
-    "gzip_bytes": 180269,
-    "json_sha256": "fdc88ec6b086f992adb24fce947d95a8ecb86677dfe469109b7e23881831ce57"
+    "file": "schemes_all_438/RECORD_11x18x28_m3276_Z.json.gz",
+    "gzip_bytes": 166771,
+    "json_sha256": "b1436f7e9ac5db8f0153e20cf364195d3cf8c7c760bee2f9c5000c5e8b972a2d"
   },
   {
     "format": [
@@ -7735,12 +7415,12 @@
     "delta": -11,
     "sota_exponent": 2.825193,
     "new_exponent": 2.824222,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 41835024,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_11x21x28_m3868_Q.json.gz",
-    "gzip_bytes": 287673,
-    "json_sha256": "1b3010292e416e9d88c207b35d35eec990a108d05df9836b7532af71a383e582"
+    "file": "schemes_all_438/RECORD_11x21x28_m3868_Z.json.gz",
+    "gzip_bytes": 268570,
+    "json_sha256": "041eee3ac69f0262a44bcbefe01aa483f688760f62621174ff3bd1edc1658e3c"
   },
   {
     "format": [
@@ -7758,12 +7438,12 @@
     "delta": -74,
     "sota_exponent": 2.827619,
     "new_exponent": 2.821321,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 44876601,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_11x21x29_m3964_Q.json.gz",
-    "gzip_bytes": 249505,
-    "json_sha256": "abcd9bc7b941fab1c9383c1f57fe5517b40d8079a8b9eadf0845a899098d55a7"
+    "file": "schemes_all_438/RECORD_11x21x29_m3964_Z.json.gz",
+    "gzip_bytes": 215108,
+    "json_sha256": "6289f553e1c4703cf890dd91b89fb8599a73515fcf2ff3017e8955d0db91e629"
   },
   {
     "format": [
@@ -7781,12 +7461,12 @@
     "delta": -70,
     "sota_exponent": 2.823599,
     "new_exponent": 2.817786,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 48024900,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_11x21x30_m4050_Q.json.gz",
-    "gzip_bytes": 260589,
-    "json_sha256": "7bce48a32da786d91128a57ea590d3e0e67e06667e065c143678e6e7044ed92e"
+    "file": "schemes_all_438/RECORD_11x21x30_m4050_Z.json.gz",
+    "gzip_bytes": 226240,
+    "json_sha256": "c1a97ef3724e1b6adb281e99e2dac86eda179775acce6029ec6e1c0335a09b5d"
   },
   {
     "format": [
@@ -7804,12 +7484,12 @@
     "delta": -35,
     "sota_exponent": 2.826046,
     "new_exponent": 2.82327,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 51279921,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_11x21x31_m4245_Q.json.gz",
-    "gzip_bytes": 290932,
-    "json_sha256": "9e0c6e9066a68b5cff5d33d361084b5c0ada42293fc44a247285a98f91db5481"
+    "file": "schemes_all_438/RECORD_11x21x31_m4245_Z.json.gz",
+    "gzip_bytes": 254565,
+    "json_sha256": "d84501868f339caea4ad80534be8f7c4789950af98edba0feb94061614ab8044"
   },
   {
     "format": [
@@ -7827,12 +7507,12 @@
     "delta": -5,
     "sota_exponent": 2.825253,
     "new_exponent": 2.824886,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 59290000,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_11x25x28_m4567_Q.json.gz",
-    "gzip_bytes": 249838,
-    "json_sha256": "5d52c7340fd6d30a501af2024fdb7a16571cb44ceb2511d1687a0cf67012b2ec"
+    "file": "schemes_all_438/RECORD_11x25x28_m4567_Z.json.gz",
+    "gzip_bytes": 231172,
+    "json_sha256": "76dc0e982a594b742cdb6c961bca14b284773e48b1382c3713092f536af995b8"
   },
   {
     "format": [
@@ -8459,29 +8139,6 @@
     "format": [
       13,
       18,
-      26
-    ],
-    "oriented_dims": [
-      13,
-      18,
-      26
-    ],
-    "sota_rank": 3626,
-    "new_rank": 3617,
-    "delta": -9,
-    "sota_exponent": 2.821815,
-    "new_exponent": 2.82096,
-    "ring": "Z",
-    "brent_equations_checked": 37015056,
-    "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_13x18x26_m3617_Z.json.gz",
-    "gzip_bytes": 171579,
-    "json_sha256": "4ba4e8c2152c82ac5a4207a04c76614065d613fe16d75a40cd44c6ea6dd90f47"
-  },
-  {
-    "format": [
-      13,
-      18,
       28
     ],
     "oriented_dims": [
@@ -8793,12 +8450,12 @@
     "delta": -46,
     "sota_exponent": 2.825449,
     "new_exponent": 2.822159,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 62678889,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_13x21x29_m4650_Q.json.gz",
-    "gzip_bytes": 288824,
-    "json_sha256": "c835918dfcd8967dd04d8828b5d2a562cab77de79563c3e4264a736b736a72a5"
+    "file": "schemes_all_438/RECORD_13x21x29_m4650_Z.json.gz",
+    "gzip_bytes": 251556,
+    "json_sha256": "93cede54dfb25f4e07e9d38787f359415d2fae2639fc7f9cd4701e3fe68ec9fb"
   },
   {
     "format": [
@@ -8816,12 +8473,12 @@
     "delta": -28,
     "sota_exponent": 2.821,
     "new_exponent": 2.819046,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 67076100,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_13x21x30_m4756_Q.json.gz",
-    "gzip_bytes": 300419,
-    "json_sha256": "b8e442cd515723f5f8e881820162400a680c831c3da90c1e6d9faff2e3306ca4"
+    "file": "schemes_all_438/RECORD_13x21x30_m4756_Z.json.gz",
+    "gzip_bytes": 263062,
+    "json_sha256": "c498c48d179859806e3d48597c5e3feb145762dea4e71c053fc7526daf4deb22"
   },
   {
     "format": [
@@ -8839,12 +8496,12 @@
     "delta": -7,
     "sota_exponent": 2.824291,
     "new_exponent": 2.823825,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 71622369,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_13x21x31_m4976_Q.json.gz",
-    "gzip_bytes": 351933,
-    "json_sha256": "cb74dec88b38e495acf3549a71cf1a71e32576dce257c8ee7a7e84f9b891805f"
+    "file": "schemes_all_438/RECORD_13x21x31_m4976_Z.json.gz",
+    "gzip_bytes": 318635,
+    "json_sha256": "686fb2b5bf17ffa27a07f3dd88a03e14b4c482f7329e04b63796ffd8d51cbd0a"
   },
   {
     "format": [
@@ -9161,12 +8818,12 @@
     "delta": -63,
     "sota_exponent": 2.819006,
     "new_exponent": 2.813808,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 49787136,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_14x18x28_m4071_Q.json.gz",
-    "gzip_bytes": 246697,
-    "json_sha256": "4e087c3ad8ceb87a3cdb1ab112785610261d3169cc1a3e3fdddb174885c3150c"
+    "file": "schemes_all_438/RECORD_14x18x28_m4071_Z.json.gz",
+    "gzip_bytes": 211217,
+    "json_sha256": "244e44d20517009a764f0eeaa37fb23b7254454be0d0dc238d54806777fdfa8a"
   },
   {
     "format": [
@@ -9414,12 +9071,12 @@
     "delta": -28,
     "sota_exponent": 2.818016,
     "new_exponent": 2.815737,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 50979600,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_15x17x28_m4140_Q.json.gz",
-    "gzip_bytes": 244200,
-    "json_sha256": "70ccfd959238173adfd868885aa879fb94e9373461054b616f743cb9fa781269"
+    "file": "schemes_all_438/RECORD_15x17x28_m4140_Z.json.gz",
+    "gzip_bytes": 212931,
+    "json_sha256": "d305abafd7dead45563635147ae6ce87300d0bcce5733911af73218ad0e83e5e"
   },
   {
     "format": [
@@ -10302,12 +9959,12 @@
     "delta": -34,
     "sota_exponent": 2.818502,
     "new_exponent": 2.815737,
-    "ring": "Q",
+    "ring": "Z",
     "brent_equations_checked": 50979600,
     "exact_residual": 0,
-    "file": "schemes_all_438/RECORD_17x20x21_m4140_Q.json.gz",
-    "gzip_bytes": 232955,
-    "json_sha256": "af625387174fafc55223c31657cf9832d34a53429539f3338b523b6408131c43"
+    "file": "schemes_all_438/RECORD_17x20x21_m4140_Z.json.gz",
+    "gzip_bytes": 212358,
+    "json_sha256": "0ecad6986e0c0b4fbddbe5d69007d09842245e11bfee4daf0ad10d8e85a45ade"
   },
   {
     "format": [
