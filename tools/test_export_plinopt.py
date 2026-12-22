@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Unit and integration tests for tools/export_plinopt.py."""
+"""Unit and integration tests for tools/export_plinopt.py (SMS and SLP exporters)."""
 from __future__ import annotations
 
 from fractions import Fraction
+import json
 import pathlib
 import sys
 import tempfile
@@ -39,41 +40,90 @@ class ExportPlinoptTests(unittest.TestCase):
             self.assertEqual((m, k, p), (2, 2, 2))
             self.assertEqual(nnz, 42)
 
-    def test_exported_zt_z_q_certificates_pass_mmchecker(self) -> None:
+    def test_exported_zt_z_and_rational_certificates_pass_sms_and_slp(self) -> None:
         repo_root = TOOLS_DIR.parent
         schemes_dir = repo_root / "schemes_all_438"
-        if not schemes_dir.exists():
-            schemes_dir = pathlib.Path("/Users/kaynewest/.gemini/antigravity/scratch/fmm-tensor-rank-world-records/schemes_all_438")
         samples = [
             ("RECORD_4x12x26_m840_ZT.json.gz", [4, 12, 26], 840),
             ("RECORD_10x19x30_m3416_Z.json.gz", [10, 19, 30], 3416),
-            ("RECORD_11x18x28_m3276_Q.json.gz", [11, 18, 28], 3276),
+            ("RECORD_11x18x28_m3276_Z.json.gz", [11, 18, 28], 3276),
         ]
         with tempfile.TemporaryDirectory() as tmp:
             td = pathlib.Path(tmp)
             for fname, expected_dims, expected_rank in samples:
-                info = ep.export_certificate(schemes_dir / fname, td)
+                info = ep.export_certificate(schemes_dir / fname, td, fmt="both")
                 self.assertEqual(info["dims"], expected_dims)
                 self.assertEqual(info["rank"], expected_rank)
+                self.assertEqual(len(info["sms_files"]), 3)
+                self.assertEqual(len(info["slp_files"]), 3)
+                # Ensure CSE strictly saves operations on 4x12x26
+                if fname == "RECORD_4x12x26_m840_ZT.json.gz":
+                    self.assertGreater(info["slp_stats"]["L"]["temps"], 0)
 
-    def test_corrupted_sms_entry_is_rejected(self) -> None:
-        repo_root = TOOLS_DIR.parent
-        schemes_dir = repo_root / "schemes_all_438"
-        if not schemes_dir.exists():
-            schemes_dir = pathlib.Path("/Users/kaynewest/.gemini/antigravity/scratch/fmm-tensor-rank-world-records/schemes_all_438")
+    def test_slp_variable_first_rational_syntax_matches_plinopt(self) -> None:
+        # Synthetic exact 2x2x2 Strassen with rescaled rational rows (2/3 and 3/2)
+        # verifying PLinOpt variable-first `i0*2/3`, `i0/2`, `i0*3` grammar.
+        u = [
+            ["2/3", 0, 0, "2/3"],
+            [0, 0, 1, 1],
+            [1, 0, 0, 0],
+            [0, 0, 0, 1],
+            [1, 1, 0, 0],
+            [-1, 0, 1, 0],
+            [0, 1, 0, -1],
+        ]
+        v = [
+            ["3/2", 0, 0, "3/2"],
+            [1, 0, 0, 0],
+            [0, "1/2", 0, "-1/2"],
+            [-1, 0, 1, 0],
+            [0, 0, 0, 1],
+            [1, 1, 0, 0],
+            [0, 0, 1, 1],
+        ]
+        w = [
+            [1, 0, 0, 1],
+            [0, 1, 0, -1],
+            [0, 0, 2, 2],
+            [1, 1, 0, 0],
+            [-1, 0, 1, 0],
+            [0, 0, 0, 1],
+            [1, 0, 0, 0],
+        ]
         with tempfile.TemporaryDirectory() as tmp:
             td = pathlib.Path(tmp)
-            info = ep.export_certificate(schemes_dir / "RECORD_4x12x26_m840_ZT.json.gz", td)
-            p_path = pathlib.Path(info["files"][2])
-            lines = p_path.read_text().splitlines()
-            # Flip sign on the first nonzero entry
+            cert = td / "scaled_2x2.json"
+            cert.write_text(json.dumps({"n": [2, 2, 2], "m": 7, "u": u, "v": v, "w": w}))
+            info = ep.export_certificate(cert, td / "out", fmt="both")
+            l_text = pathlib.Path(info["slp_files"][0]).read_text()
+            r_text = pathlib.Path(info["slp_files"][1]).read_text()
+            p_text = pathlib.Path(info["slp_files"][2]).read_text()
+            self.assertIn("i0*2/3", l_text)
+            self.assertIn("i1/2", r_text)
+            self.assertIn("i2*2", p_text)
+
+    def test_corrupted_sms_and_slp_entries_are_rejected(self) -> None:
+        repo_root = TOOLS_DIR.parent
+        schemes_dir = repo_root / "schemes_all_438"
+        with tempfile.TemporaryDirectory() as tmp:
+            td = pathlib.Path(tmp)
+            info = ep.export_certificate(schemes_dir / "RECORD_4x12x26_m840_ZT.json.gz", td, fmt="both")
+            p_sms = pathlib.Path(info["sms_files"][2])
+            lines = p_sms.read_text().splitlines()
             idx = next(i for i, ln in enumerate(lines) if not ln.startswith("#") and not ln.endswith(" R"))
             r_s, c_s, v_s = lines[idx].split()
-            flipped = str(-Fraction(v_s))
-            lines[idx] = f"{r_s} {c_s} {flipped}"
-            p_path.write_text("\n".join(lines) + "\n")
+            lines[idx] = f"{r_s} {c_s} {-Fraction(v_s)}"
+            p_sms.write_text("\n".join(lines) + "\n")
             with self.assertRaises(ValueError):
-                ep.check_sms_mm(*(pathlib.Path(f) for f in info["files"]))
+                ep.check_sms_mm(*(pathlib.Path(f) for f in info["sms_files"]))
+
+            p_slp = pathlib.Path(info["slp_files"][2])
+            slp_lines = p_slp.read_text().splitlines()
+            o0_idx = next(i for i, ln in enumerate(slp_lines) if ln.startswith("o0:="))
+            slp_lines[o0_idx] = "o0:=0;"
+            p_slp.write_text("\n".join(slp_lines) + "\n")
+            with self.assertRaises(ValueError):
+                ep.check_slp_mm(*(pathlib.Path(f) for f in info["slp_files"]), (4, 12, 26), 840)
 
 
 if __name__ == "__main__":

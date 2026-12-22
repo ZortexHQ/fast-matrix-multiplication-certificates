@@ -27,7 +27,7 @@ def require(condition: bool, message: str) -> None:
 
 
 def load_manifest(base: Path) -> list[dict]:
-    """Return the 499 normalized targets after validating catalog and inventory."""
+    """Return the 482 normalized targets after validating catalog, ring purity, and inventory."""
     baseline_bytes = (base / "fmm_sota.json").read_bytes()
     digest = hashlib.sha256(baseline_bytes).hexdigest()
     require(digest == BASELINE_SHA256, f"Baseline SHA-256 mismatch: {digest}")
@@ -36,7 +36,7 @@ def load_manifest(base: Path) -> list[dict]:
     require(len(baseline) == len(baseline_doc["entries"]) == 5456,
             "Expected 5,456 unique baseline formats")
     rows = json.loads((base / "all_438_certified_manifest.json").read_bytes())
-    require(len(rows) == 438, f"Expected 438 primary records, found {len(rows)}")
+    require(len(rows) == 424, f"Expected 424 irreducible primary records, found {len(rows)}")
     formats: set[tuple] = set()
     targets = []
     for row in rows:
@@ -51,6 +51,8 @@ def load_manifest(base: Path) -> list[dict]:
                 f"Baseline rank mismatch for {key}")
         require(type(row["new_rank"]) is int and 0 < row["new_rank"] < baseline[key],
                 f"No strict baseline improvement for {key}")
+        require(row["ring"] in ("Z", "ZT"),
+                f"Expected pure-integer ring Z or ZT (no Q denominators) for {key}, got {row['ring']!r}")
         require(row["delta"] == row["new_rank"] - baseline[key],
                 f"Rank delta mismatch for {key}")
         equations = prod(dims) ** 2
@@ -78,7 +80,7 @@ def load_manifest(base: Path) -> list[dict]:
                 brent_equations_checked=equations, dense_bytes=16 * equations,
                 sota_rank=baseline[key], variant=True,
             ))
-    require(len(targets) == 499, f"Expected 499 certificates, found {len(targets)}")
+    require(len(targets) == 482, f"Expected 482 certificates, found {len(targets)}")
     expected = {target["file"] for target in targets}
     require(len(expected) == len(targets), "Duplicate certificate filenames")
     actual = {p.relative_to(base).as_posix()

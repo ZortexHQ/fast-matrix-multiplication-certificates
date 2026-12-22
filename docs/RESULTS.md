@@ -1,35 +1,30 @@
-# All 438 explicit improved formats
+# All 424 irreducible explicit improved formats (100% pure integer Z / ternary ZT)
 
 [Overview](../README.md) · [Proof](PROOF.md) · [Verify](VERIFY.md) · [Evidence](EVIDENCE.md)
 
-Each row links the complete primary exact tensor decomposition. The last column links an additional ternary variant when the best primary decomposition uses other coefficients. Every rank in this table is an upper bound.
+Each row links the complete primary coefficient certificate. All 54 formerly rational (`Q`) entries have been promoted to exact integers (`Z`/`ZT`), and all 14 closure-dominated or closure-tied entries flagged during external review have been pruned so every listed primary format is strictly irreducible. Every rank in this table is an upper bound.
 
 Baseline: [December 1, 2026 FMM catalog](EVIDENCE.md#baseline-and-comparison). Source: [`all_438_certified_manifest.json`](../all_438_certified_manifest.json). Generate this page with `python3 scripts/build_result_index.py`.
 
-**438 primary decompositions · 61 additional variants · 9,481 cumulative products saved.**
+**424 irreducible primary certificates (`0` Q, `0` dominated, `0` tied) · 58 additional ternary variants · 9,351 cumulative products saved across primary formats (`517` total catalog improvements over Z).**
 
-`ZT` means coefficients −1, 0, +1; `Z` means integer; `Q` means rational. [Domains and notation](PROOF.md#what-the-result-establishes). The exponent column is the derived value $3\log(R)/\log(mnp)$.
+`ZT` means coefficients −1, 0, +1; `Z` means exact integer (universal characteristic). [Domains and notation](PROOF.md#what-the-result-establishes). The exponent column is the derived value $3\log(R)/\log(mnp)$.
 
-| Format | Baseline | New bound / decomposition | Saved | Coefficients | Exponent | Extra ternary decomposition |
+| Format | Baseline | New bound / certificate | Saved | Coefficients | Exponent | Extra ternary certificate |
 | :--- | ---: | ---: | ---: | :---: | ---: | :--- |
 | 3 × 20 × 26 | 1,152 | **[1,151](../schemes_all_438/RECORD_3x20x26_m1151_Z.json.gz)** | 1 | `Z` | 2.875937 | None |
 | 3 × 21 × 23 | 1,077 | **[1,076](../schemes_all_438/RECORD_3x21x23_m1076_Z.json.gz)** | 1 | `Z` | 2.877330 | None |
 | 3 × 21 × 24 | 1,120 | **[1,112](../schemes_all_438/RECORD_3x21x24_m1112_Z.json.gz)** | 8 | `Z` | 2.874089 | [1,116 products](../schemes_all_438/RECORD_3x21x24_m1116_ZT.json.gz) |
-| 3 × 21 × 28 | 1,304 | **[1,302](../schemes_all_438/RECORD_3x21x28_m1302_Q.json.gz)** | 2 | `Q` | 2.878126 | None |
-| 3 × 21 × 29 | 1,356 | **[1,349](../schemes_all_438/RECORD_3x21x29_m1349_Z.json.gz)** | 7 | `Z` | 2.878844 | None |
-| 3 × 21 × 31 | 1,447 | **[1,445](../schemes_all_438/RECORD_3x21x31_m1445_Z.json.gz)** | 2 | `Z` | 2.880724 | None |
 | 3 × 21 × 32 | 1,493 | **[1,488](../schemes_all_438/RECORD_3x21x32_m1488_Z.json.gz)** | 5 | `Z` | 2.880265 | None |
-| 3 × 24 × 25 | 1,322 | **[1,320](../schemes_all_438/RECORD_3x24x25_m1320_Q.json.gz)** | 2 | `Q` | 2.875864 | None |
+| 3 × 24 × 25 | 1,322 | **[1,320](../schemes_all_438/RECORD_3x24x25_m1320_Z.json.gz)** | 2 | `Z` | 2.875864 | None |
 | 3 × 25 × 31 | 1,689 | **[1,686](../schemes_all_438/RECORD_3x25x31_m1686_ZT.json.gz)** | 3 | `ZT` | 2.875626 | None |
 | 3 × 26 × 26 | 1,500 | **[1,498](../schemes_all_438/RECORD_3x26x26_m1498_Z.json.gz)** | 2 | `Z` | 2.880659 | [1,499 products](../schemes_all_438/RECORD_3x26x26_m1499_ZT.json.gz) |
 | 3 × 26 × 29 | 1,666 | **[1,657](../schemes_all_438/RECORD_3x26x29_m1657_Z.json.gz)** | 9 | `Z` | 2.879114 | [1,661 products](../schemes_all_438/RECORD_3x26x29_m1661_ZT.json.gz) |
 | 3 × 26 × 31 | 1,774 | **[1,766](../schemes_all_438/RECORD_3x26x31_m1766_Z.json.gz)** | 8 | `Z` | 2.879000 | [1,768 products](../schemes_all_438/RECORD_3x26x31_m1768_ZT.json.gz) |
 | 3 × 29 × 30 | 1,889 | **[1,881](../schemes_all_438/RECORD_3x29x30_m1881_ZT.json.gz)** | 8 | `ZT` | 2.875095 | None |
 | 3 × 29 × 31 | 1,968 | **[1,957](../schemes_all_438/RECORD_3x29x31_m1957_Z.json.gz)** | 11 | `Z` | 2.878203 | [1,962 products](../schemes_all_438/RECORD_3x29x31_m1962_ZT.json.gz) |
-| 3 × 29 × 32 | 2,032 | **[2,026](../schemes_all_438/RECORD_3x29x32_m2026_ZT.json.gz)** | 6 | `ZT` | 2.879788 | None |
 | 3 × 30 × 31 | 2,010 | **[1,997](../schemes_all_438/RECORD_3x30x31_m1997_Z.json.gz)** | 13 | `Z` | 2.873555 | [2,003 products](../schemes_all_438/RECORD_3x30x31_m2003_ZT.json.gz) |
-| 3 × 31 × 31 | 2,103 | **[2,085](../schemes_all_438/RECORD_3x31x31_m2085_Q.json.gz)** | 18 | `Q` | 2.877967 | [2,096 products](../schemes_all_438/RECORD_3x31x31_m2096_ZT.json.gz) |
-| 3 × 31 × 32 | 2,165 | **[2,153](../schemes_all_438/RECORD_3x31x32_m2153_Z.json.gz)** | 12 | `Z` | 2.878581 | [2,157 products](../schemes_all_438/RECORD_3x31x32_m2157_ZT.json.gz) |
+| 3 × 31 × 31 | 2,103 | **[2,085](../schemes_all_438/RECORD_3x31x31_m2085_Z.json.gz)** | 18 | `Z` | 2.877967 | [2,096 products](../schemes_all_438/RECORD_3x31x31_m2096_ZT.json.gz) |
 | 4 × 12 × 26 | 841 | **[840](../schemes_all_438/RECORD_4x12x26_m840_ZT.json.gz)** | 1 | `ZT` | 2.833408 | None |
 | 4 × 12 × 28 | 900 | **[895](../schemes_all_438/RECORD_4x12x28_m895_ZT.json.gz)** | 5 | `ZT` | 2.830671 | None |
 | 4 × 12 × 29 | 932 | **[930](../schemes_all_438/RECORD_4x12x29_m930_ZT.json.gz)** | 2 | `ZT` | 2.832847 | None |
@@ -38,7 +33,7 @@ Baseline: [December 1, 2026 FMM catalog](EVIDENCE.md#baseline-and-comparison). S
 | 4 × 17 × 32 | 1,446 | **[1,422](../schemes_all_438/RECORD_4x17x32_m1422_Z.json.gz)** | 24 | `Z` | 2.833932 | [1,438 products](../schemes_all_438/RECORD_4x17x32_m1438_ZT.json.gz) |
 | 4 × 18 × 26 | 1,230 | **[1,229](../schemes_all_438/RECORD_4x18x26_m1229_Z.json.gz)** | 1 | `Z` | 2.832454 | None |
 | 4 × 18 × 27 | 1,280 | **[1,274](../schemes_all_438/RECORD_4x18x27_m1274_Z.json.gz)** | 6 | `Z` | 2.832584 | None |
-| 4 × 18 × 31 | 1,464 | **[1,460](../schemes_all_438/RECORD_4x18x31_m1460_Q.json.gz)** | 4 | `Q` | 2.834854 | None |
+| 4 × 18 × 31 | 1,464 | **[1,460](../schemes_all_438/RECORD_4x18x31_m1460_Z.json.gz)** | 4 | `Z` | 2.834854 | None |
 | 4 × 19 × 26 | 1,303 | **[1,296](../schemes_all_438/RECORD_4x19x26_m1296_Z.json.gz)** | 7 | `Z` | 2.833258 | None |
 | 4 × 19 × 27 | 1,353 | **[1,342](../schemes_all_438/RECORD_4x19x27_m1342_Z.json.gz)** | 11 | `Z` | 2.832957 | None |
 | 4 × 19 × 29 | 1,456 | **[1,440](../schemes_all_438/RECORD_4x19x29_m1440_Z.json.gz)** | 16 | `Z` | 2.834127 | None |
@@ -48,30 +43,30 @@ Baseline: [December 1, 2026 FMM catalog](EVIDENCE.md#baseline-and-comparison). S
 | 4 × 20 × 27 | 1,398 | **[1,390](../schemes_all_438/RECORD_4x20x27_m1390_Z.json.gz)** | 8 | `Z` | 2.827763 | None |
 | 4 × 21 × 22 | 1,212 | **[1,209](../schemes_all_438/RECORD_4x21x22_m1209_Z.json.gz)** | 3 | `Z` | 2.830769 | None |
 | 4 × 21 × 23 | 1,256 | **[1,255](../schemes_all_438/RECORD_4x21x23_m1255_Z.json.gz)** | 1 | `Z` | 2.828944 | None |
-| 4 × 21 × 26 | 1,428 | **[1,422](../schemes_all_438/RECORD_4x21x26_m1422_Q.json.gz)** | 6 | `Q` | 2.832580 | None |
-| 4 × 21 × 27 | 1,480 | **[1,474](../schemes_all_438/RECORD_4x21x27_m1474_Q.json.gz)** | 6 | `Q` | 2.832689 | None |
-| 4 × 21 × 29 | 1,592 | **[1,584](../schemes_all_438/RECORD_4x21x29_m1584_Q.json.gz)** | 8 | `Q` | 2.834420 | None |
-| 4 × 21 × 31 | 1,707 | **[1,692](../schemes_all_438/RECORD_4x21x31_m1692_Q.json.gz)** | 15 | `Q` | 2.835544 | [1,698 products](../schemes_all_438/RECORD_4x21x31_m1698_ZT.json.gz) |
+| 4 × 21 × 26 | 1,428 | **[1,422](../schemes_all_438/RECORD_4x21x26_m1422_Z.json.gz)** | 6 | `Z` | 2.832580 | None |
+| 4 × 21 × 27 | 1,480 | **[1,474](../schemes_all_438/RECORD_4x21x27_m1474_Z.json.gz)** | 6 | `Z` | 2.832689 | None |
+| 4 × 21 × 29 | 1,592 | **[1,584](../schemes_all_438/RECORD_4x21x29_m1584_Z.json.gz)** | 8 | `Z` | 2.834420 | None |
+| 4 × 21 × 31 | 1,707 | **[1,692](../schemes_all_438/RECORD_4x21x31_m1692_Z.json.gz)** | 15 | `Z` | 2.835544 | [1,698 products](../schemes_all_438/RECORD_4x21x31_m1698_ZT.json.gz) |
 | 4 × 21 × 32 | 1,751 | **[1,734](../schemes_all_438/RECORD_4x21x32_m1734_Z.json.gz)** | 17 | `Z` | 2.833459 | None |
 | 4 × 22 × 22 | 1,268 | **[1,266](../schemes_all_438/RECORD_4x22x22_m1266_Z.json.gz)** | 2 | `Z` | 2.831630 | None |
-| 4 × 22 × 26 | 1,497 | **[1,493](../schemes_all_438/RECORD_4x22x26_m1493_Q.json.gz)** | 4 | `Q` | 2.834441 | None |
-| 4 × 22 × 27 | 1,556 | **[1,549](../schemes_all_438/RECORD_4x22x27_m1549_Q.json.gz)** | 7 | `Q` | 2.834890 | None |
-| 4 × 22 × 28 | 1,605 | **[1,595](../schemes_all_438/RECORD_4x22x28_m1595_Q.json.gz)** | 10 | `Q` | 2.832930 | None |
-| 4 × 22 × 31 | 1,782 | **[1,775](../schemes_all_438/RECORD_4x22x31_m1775_Q.json.gz)** | 7 | `Q` | 2.837030 | None |
+| 4 × 22 × 26 | 1,497 | **[1,493](../schemes_all_438/RECORD_4x22x26_m1493_Z.json.gz)** | 4 | `Z` | 2.834441 | None |
+| 4 × 22 × 27 | 1,556 | **[1,549](../schemes_all_438/RECORD_4x22x27_m1549_Z.json.gz)** | 7 | `Z` | 2.834890 | None |
+| 4 × 22 × 28 | 1,605 | **[1,595](../schemes_all_438/RECORD_4x22x28_m1595_Z.json.gz)** | 10 | `Z` | 2.832930 | None |
+| 4 × 22 × 31 | 1,782 | **[1,775](../schemes_all_438/RECORD_4x22x31_m1775_Z.json.gz)** | 7 | `Z` | 2.837030 | None |
 | 4 × 22 × 32 | 1,827 | **[1,818](../schemes_all_438/RECORD_4x22x32_m1818_Z.json.gz)** | 9 | `Z` | 2.834731 | None |
-| 4 × 23 × 26 | 1,558 | **[1,555](../schemes_all_438/RECORD_4x23x26_m1555_Q.json.gz)** | 3 | `Q` | 2.833935 | None |
-| 4 × 23 × 27 | 1,620 | **[1,613](../schemes_all_438/RECORD_4x23x27_m1613_Q.json.gz)** | 7 | `Q` | 2.834307 | None |
-| 4 × 23 × 29 | 1,738 | **[1,731](../schemes_all_438/RECORD_4x23x29_m1731_Q.json.gz)** | 7 | `Q` | 2.835483 | [1,736 products](../schemes_all_438/RECORD_4x23x29_m1736_ZT.json.gz) |
-| 4 × 23 × 31 | 1,863 | **[1,846](../schemes_all_438/RECORD_4x23x31_m1846_Q.json.gz)** | 17 | `Q` | 2.835968 | [1,848 products](../schemes_all_438/RECORD_4x23x31_m1848_ZT.json.gz) |
+| 4 × 23 × 26 | 1,558 | **[1,555](../schemes_all_438/RECORD_4x23x26_m1555_Z.json.gz)** | 3 | `Z` | 2.833935 | None |
+| 4 × 23 × 27 | 1,620 | **[1,613](../schemes_all_438/RECORD_4x23x27_m1613_Z.json.gz)** | 7 | `Z` | 2.834307 | None |
+| 4 × 23 × 29 | 1,738 | **[1,731](../schemes_all_438/RECORD_4x23x29_m1731_Z.json.gz)** | 7 | `Z` | 2.835483 | [1,736 products](../schemes_all_438/RECORD_4x23x29_m1736_ZT.json.gz) |
+| 4 × 23 × 31 | 1,863 | **[1,846](../schemes_all_438/RECORD_4x23x31_m1846_Z.json.gz)** | 17 | `Z` | 2.835968 | [1,848 products](../schemes_all_438/RECORD_4x23x31_m1848_ZT.json.gz) |
 | 4 × 25 × 31 | 1,979 | **[1,950](../schemes_all_438/RECORD_4x25x31_m1950_ZT.json.gz)** | 29 | `ZT` | 2.827007 | None |
 | 4 × 26 × 26 | 1,765 | **[1,744](../schemes_all_438/RECORD_4x26x26_m1744_Z.json.gz)** | 21 | `Z` | 2.833514 | [1,746 products](../schemes_all_438/RECORD_4x26x26_m1746_ZT.json.gz) |
 | 4 × 26 × 27 | 1,828 | **[1,811](../schemes_all_438/RECORD_4x26x27_m1811_Z.json.gz)** | 17 | `Z` | 2.834289 | [1,815 products](../schemes_all_438/RECORD_4x26x27_m1815_ZT.json.gz) |
-| 4 × 26 × 28 | 1,868 | **[1,866](../schemes_all_438/RECORD_4x26x28_m1866_Q.json.gz)** | 2 | `Q` | 2.832619 | None |
+| 4 × 26 × 28 | 1,868 | **[1,866](../schemes_all_438/RECORD_4x26x28_m1866_Z.json.gz)** | 2 | `Z` | 2.832619 | None |
 | 4 × 26 × 29 | 1,941 | **[1,924](../schemes_all_438/RECORD_4x26x29_m1924_Z.json.gz)** | 17 | `Z` | 2.831674 | [1,929 products](../schemes_all_438/RECORD_4x26x29_m1929_ZT.json.gz) |
 | 4 × 26 × 30 | 1,970 | **[1,964](../schemes_all_438/RECORD_4x26x30_m1964_ZT.json.gz)** | 6 | `ZT` | 2.827415 | None |
 | 4 × 26 × 31 | 2,074 | **[2,040](../schemes_all_438/RECORD_4x26x31_m2040_Z.json.gz)** | 34 | `Z` | 2.830038 | [2,043 products](../schemes_all_438/RECORD_4x26x31_m2043_ZT.json.gz) |
 | 4 × 26 × 32 | 2,134 | **[2,109](../schemes_all_438/RECORD_4x26x32_m2109_Z.json.gz)** | 25 | `Z` | 2.831264 | [2,115 products](../schemes_all_438/RECORD_4x26x32_m2115_ZT.json.gz) |
-| 4 × 27 × 27 | 1,890 | **[1,876](../schemes_all_438/RECORD_4x27x27_m1876_Q.json.gz)** | 14 | `Q` | 2.834142 | None |
+| 4 × 27 × 27 | 1,890 | **[1,876](../schemes_all_438/RECORD_4x27x27_m1876_Z.json.gz)** | 14 | `Z` | 2.834142 | None |
 | 4 × 27 × 29 | 2,018 | **[2,003](../schemes_all_438/RECORD_4x27x29_m2003_Z.json.gz)** | 15 | `Z` | 2.833395 | [2,017 products](../schemes_all_438/RECORD_4x27x29_m2017_ZT.json.gz) |
 | 4 × 27 × 30 | 2,060 | **[2,048](../schemes_all_438/RECORD_4x27x30_m2048_ZT.json.gz)** | 12 | `ZT` | 2.829757 | None |
 | 4 × 27 × 31 | 2,165 | **[2,126](../schemes_all_438/RECORD_4x27x31_m2126_Z.json.gz)** | 39 | `Z` | 2.832141 | [2,130 products](../schemes_all_438/RECORD_4x27x31_m2130_ZT.json.gz) |
@@ -85,9 +80,8 @@ Baseline: [December 1, 2026 FMM catalog](EVIDENCE.md#baseline-and-comparison). S
 | 4 × 29 × 32 | 2,370 | **[2,334](../schemes_all_438/RECORD_4x29x32_m2334_Z.json.gz)** | 36 | `Z` | 2.830648 | [2,347 products](../schemes_all_438/RECORD_4x29x32_m2347_ZT.json.gz) |
 | 4 × 30 × 31 | 2,329 | **[2,299](../schemes_all_438/RECORD_4x30x31_m2299_Z.json.gz)** | 30 | `Z` | 2.824393 | [2,309 products](../schemes_all_438/RECORD_4x30x31_m2309_ZT.json.gz) |
 | 4 × 30 × 32 | 2,391 | **[2,380](../schemes_all_438/RECORD_4x30x32_m2380_Z.json.gz)** | 11 | `Z` | 2.826115 | None |
-| 4 × 31 × 31 | 2,453 | **[2,401](../schemes_all_438/RECORD_4x31x31_m2401_Q.json.gz)** | 52 | `Q` | 2.828951 | [2,429 products](../schemes_all_438/RECORD_4x31x31_m2429_ZT.json.gz) |
-| 4 × 31 × 32 | 2,519 | **[2,488](../schemes_all_438/RECORD_4x31x32_m2488_Q.json.gz)** | 31 | `Q` | 2.830999 | [2,507 products](../schemes_all_438/RECORD_4x31x32_m2507_ZT.json.gz) |
-| 4 × 32 × 32 | 2,595 | **[2,584](../schemes_all_438/RECORD_4x32x32_m2584_Z.json.gz)** | 11 | `Z` | 2.833848 | None |
+| 4 × 31 × 31 | 2,453 | **[2,401](../schemes_all_438/RECORD_4x31x31_m2401_Z.json.gz)** | 52 | `Z` | 2.828951 | [2,429 products](../schemes_all_438/RECORD_4x31x31_m2429_ZT.json.gz) |
+| 4 × 31 × 32 | 2,519 | **[2,488](../schemes_all_438/RECORD_4x31x32_m2488_Z.json.gz)** | 31 | `Z` | 2.830999 | [2,507 products](../schemes_all_438/RECORD_4x31x32_m2507_ZT.json.gz) |
 | 5 × 14 × 28 | 1,325 | **[1,324](../schemes_all_438/RECORD_5x14x28_m1324_Z.json.gz)** | 1 | `Z` | 2.844756 | None |
 | 5 × 16 × 26 | 1,380 | **[1,376](../schemes_all_438/RECORD_5x16x26_m1376_Z.json.gz)** | 4 | `Z` | 2.837756 | None |
 | 5 × 16 × 31 | 1,638 | **[1,636](../schemes_all_438/RECORD_5x16x31_m1636_Z.json.gz)** | 2 | `Z` | 2.840326 | None |
@@ -113,8 +107,8 @@ Baseline: [December 1, 2026 FMM catalog](EVIDENCE.md#baseline-and-comparison). S
 | 5 × 20 × 27 | 1,776 | **[1,762](../schemes_all_438/RECORD_5x20x27_m1762_Z.json.gz)** | 14 | `Z` | 2.837944 | None |
 | 5 × 20 × 29 | 1,893 | **[1,890](../schemes_all_438/RECORD_5x20x29_m1890_Z.json.gz)** | 3 | `Z` | 2.838895 | None |
 | 5 × 20 × 31 | 2,032 | **[2,015](../schemes_all_438/RECORD_5x20x31_m2015_Z.json.gz)** | 17 | `Z` | 2.839243 | [2,025 products](../schemes_all_438/RECORD_5x20x31_m2025_ZT.json.gz) |
-| 5 × 21 × 25 | 1,737 | **[1,734](../schemes_all_438/RECORD_5x21x25_m1734_Q.json.gz)** | 3 | `Q` | 2.841995 | None |
-| 5 × 21 × 28 | 1,940 | **[1,926](../schemes_all_438/RECORD_5x21x28_m1926_Q.json.gz)** | 14 | `Q` | 2.841114 | None |
+| 5 × 21 × 25 | 1,737 | **[1,734](../schemes_all_438/RECORD_5x21x25_m1734_Z.json.gz)** | 3 | `Z` | 2.841995 | None |
+| 5 × 21 × 28 | 1,940 | **[1,926](../schemes_all_438/RECORD_5x21x28_m1926_Z.json.gz)** | 14 | `Z` | 2.841114 | None |
 | 5 × 21 × 29 | 2,014 | **[2,000](../schemes_all_438/RECORD_5x21x29_m2000_Z.json.gz)** | 14 | `Z` | 2.842785 | None |
 | 5 × 21 × 30 | 2,070 | **[2,045](../schemes_all_438/RECORD_5x21x30_m2045_Z.json.gz)** | 25 | `Z` | 2.839108 | [2,065 products](../schemes_all_438/RECORD_5x21x30_m2065_ZT.json.gz) |
 | 5 × 21 × 31 | 2,154 | **[2,128](../schemes_all_438/RECORD_5x21x31_m2128_Z.json.gz)** | 26 | `Z` | 2.842354 | None |
@@ -137,21 +131,19 @@ Baseline: [December 1, 2026 FMM catalog](EVIDENCE.md#baseline-and-comparison). S
 | 5 × 26 × 27 | 2,322 | **[2,318](../schemes_all_438/RECORD_5x26x27_m2318_Z.json.gz)** | 4 | `Z` | 2.847522 | None |
 | 5 × 26 × 29 | 2,476 | **[2,461](../schemes_all_438/RECORD_5x26x29_m2461_Z.json.gz)** | 15 | `Z` | 2.844621 | [2,472 products](../schemes_all_438/RECORD_5x26x29_m2472_ZT.json.gz) |
 | 5 × 26 × 30 | 2,555 | **[2,509](../schemes_all_438/RECORD_5x26x30_m2509_Z.json.gz)** | 46 | `Z` | 2.839966 | [2,518 products](../schemes_all_438/RECORD_5x26x30_m2518_ZT.json.gz) |
-| 5 × 26 × 31 | 2,667 | **[2,624](../schemes_all_438/RECORD_5x26x31_m2624_Q.json.gz)** | 43 | `Q` | 2.844944 | [2,648 products](../schemes_all_438/RECORD_5x26x31_m2648_ZT.json.gz) |
+| 5 × 26 × 31 | 2,667 | **[2,624](../schemes_all_438/RECORD_5x26x31_m2624_Z.json.gz)** | 43 | `Z` | 2.844944 | [2,648 products](../schemes_all_438/RECORD_5x26x31_m2648_ZT.json.gz) |
 | 5 × 26 × 32 | 2,727 | **[2,708](../schemes_all_438/RECORD_5x26x32_m2708_Z.json.gz)** | 19 | `Z` | 2.845449 | [2,722 products](../schemes_all_438/RECORD_5x26x32_m2722_ZT.json.gz) |
-| 5 × 27 × 27 | 2,403 | **[2,398](../schemes_all_438/RECORD_5x27x27_m2398_Q.json.gz)** | 5 | `Q` | 2.846830 | None |
+| 5 × 27 × 27 | 2,403 | **[2,398](../schemes_all_438/RECORD_5x27x27_m2398_Z.json.gz)** | 5 | `Z` | 2.846830 | None |
 | 5 × 27 × 30 | 2,630 | **[2,613](../schemes_all_438/RECORD_5x27x30_m2613_Z.json.gz)** | 17 | `Z` | 2.841731 | [2,629 products](../schemes_all_438/RECORD_5x27x30_m2629_ZT.json.gz) |
 | 5 × 27 × 31 | 2,761 | **[2,726](../schemes_all_438/RECORD_5x27x31_m2726_Z.json.gz)** | 35 | `Z` | 2.845788 | [2,760 products](../schemes_all_438/RECORD_5x27x31_m2760_ZT.json.gz) |
 | 5 × 28 × 29 | 2,648 | **[2,644](../schemes_all_438/RECORD_5x28x29_m2644_Z.json.gz)** | 4 | `Z` | 2.845146 | None |
-| 5 × 28 × 30 | 2,721 | **[2,670](../schemes_all_438/RECORD_5x28x30_m2670_Q.json.gz)** | 51 | `Q` | 2.837104 | None |
+| 5 × 28 × 30 | 2,721 | **[2,670](../schemes_all_438/RECORD_5x28x30_m2670_Z.json.gz)** | 51 | `Z` | 2.837104 | None |
 | 5 × 28 × 31 | 2,824 | **[2,799](../schemes_all_438/RECORD_5x28x31_m2799_Z.json.gz)** | 25 | `Z` | 2.842897 | None |
-| 5 × 28 × 32 | 2,896 | **[2,890](../schemes_all_438/RECORD_5x28x32_m2890_Q.json.gz)** | 6 | `Q` | 2.843578 | None |
 | 5 × 29 × 29 | 2,739 | **[2,722](../schemes_all_438/RECORD_5x29x29_m2722_Z.json.gz)** | 17 | `Z` | 2.843634 | None |
 | 5 × 29 × 31 | 2,916 | **[2,895](../schemes_all_438/RECORD_5x29x31_m2895_Z.json.gz)** | 21 | `Z` | 2.843064 | None |
 | 5 × 30 × 31 | 2,989 | **[2,959](../schemes_all_438/RECORD_5x30x31_m2959_Z.json.gz)** | 30 | `Z` | 2.839419 | None |
 | 5 × 30 × 32 | 3,074 | **[3,057](../schemes_all_438/RECORD_5x30x32_m3057_Z.json.gz)** | 17 | `Z` | 2.840315 | None |
-| 5 × 31 × 31 | 3,144 | **[3,090](../schemes_all_438/RECORD_5x31x31_m3090_Q.json.gz)** | 54 | `Q` | 2.843766 | None |
-| 5 × 31 × 32 | 3,232 | **[3,202](../schemes_all_438/RECORD_5x31x32_m3202_Z.json.gz)** | 30 | `Z` | 2.845709 | None |
+| 5 × 31 × 31 | 3,144 | **[3,090](../schemes_all_438/RECORD_5x31x31_m3090_Z.json.gz)** | 54 | `Z` | 2.843766 | None |
 | 5 × 32 × 32 | 3,320 | **[3,303](../schemes_all_438/RECORD_5x32x32_m3303_Z.json.gz)** | 17 | `Z` | 2.846039 | None |
 | 6 × 16 × 19 | 1,164 | **[1,152](../schemes_all_438/RECORD_6x16x19_m1152_ZT.json.gz)** | 12 | `ZT` | 2.816402 | None |
 | 6 × 16 × 25 | 1,498 | **[1,484](../schemes_all_438/RECORD_6x16x25_m1484_Z.json.gz)** | 14 | `Z` | 2.814706 | [1,488 products](../schemes_all_438/RECORD_6x16x25_m1488_ZT.json.gz) |
@@ -172,7 +164,6 @@ Baseline: [December 1, 2026 FMM catalog](EVIDENCE.md#baseline-and-comparison). S
 | 6 × 23 × 29 | 2,450 | **[2,436](../schemes_all_438/RECORD_6x23x29_m2436_ZT.json.gz)** | 14 | `ZT` | 2.820447 | None |
 | 6 × 23 × 30 | 2,480 | **[2,478](../schemes_all_438/RECORD_6x23x30_m2478_ZT.json.gz)** | 2 | `ZT` | 2.815124 | None |
 | 6 × 23 × 31 | 2,616 | **[2,598](../schemes_all_438/RECORD_6x23x31_m2598_Z.json.gz)** | 18 | `Z` | 2.821052 | [2,608 products](../schemes_all_438/RECORD_6x23x31_m2608_ZT.json.gz) |
-| 6 × 23 × 32 | 2,695 | **[2,693](../schemes_all_438/RECORD_6x23x32_m2693_Z.json.gz)** | 2 | `Z` | 2.823217 | None |
 | 6 × 24 × 31 | 2,664 | **[2,646](../schemes_all_438/RECORD_6x24x31_m2646_Z.json.gz)** | 18 | `Z` | 2.813300 | [2,658 products](../schemes_all_438/RECORD_6x24x31_m2658_ZT.json.gz) |
 | 6 × 25 × 29 | 2,656 | **[2,630](../schemes_all_438/RECORD_6x25x29_m2630_Z.json.gz)** | 26 | `Z` | 2.819815 | None |
 | 6 × 25 × 30 | 2,700 | **[2,678](../schemes_all_438/RECORD_6x25x30_m2678_Z.json.gz)** | 22 | `Z` | 2.814901 | None |
@@ -181,10 +172,10 @@ Baseline: [December 1, 2026 FMM catalog](EVIDENCE.md#baseline-and-comparison). S
 | 6 × 26 × 29 | 2,767 | **[2,754](../schemes_all_438/RECORD_6x26x29_m2754_Z.json.gz)** | 13 | `Z` | 2.823096 | None |
 | 6 × 26 × 31 | 2,954 | **[2,930](../schemes_all_438/RECORD_6x26x31_m2930_Z.json.gz)** | 24 | `Z` | 2.822809 | [2,950 products](../schemes_all_438/RECORD_6x26x31_m2950_ZT.json.gz) |
 | 6 × 26 × 32 | 3,043 | **[3,042](../schemes_all_438/RECORD_6x26x32_m3042_Z.json.gz)** | 1 | `Z` | 2.825501 | None |
-| 6 × 28 × 31 | 3,138 | **[3,102](../schemes_all_438/RECORD_6x28x31_m3102_Q.json.gz)** | 36 | `Q` | 2.818362 | None |
+| 6 × 28 × 31 | 3,138 | **[3,102](../schemes_all_438/RECORD_6x28x31_m3102_Z.json.gz)** | 36 | `Z` | 2.818362 | None |
 | 6 × 29 × 31 | 3,276 | **[3,258](../schemes_all_438/RECORD_6x29x31_m3258_Z.json.gz)** | 18 | `Z` | 2.823983 | None |
 | 6 × 29 × 32 | 3,376 | **[3,354](../schemes_all_438/RECORD_6x29x32_m3354_Z.json.gz)** | 22 | `Z` | 2.823689 | None |
-| 6 × 31 × 31 | 3,512 | **[3,481](../schemes_all_438/RECORD_6x31x31_m3481_Q.json.gz)** | 31 | `Q` | 2.825170 | None |
+| 6 × 31 × 31 | 3,512 | **[3,481](../schemes_all_438/RECORD_6x31x31_m3481_Z.json.gz)** | 31 | `Z` | 2.825170 | None |
 | 6 × 31 × 32 | 3,592 | **[3,546](../schemes_all_438/RECORD_6x31x32_m3546_Z.json.gz)** | 46 | `Z` | 2.821236 | None |
 | 7 × 10 × 28 | 1,293 | **[1,292](../schemes_all_438/RECORD_7x10x28_m1292_Z.json.gz)** | 1 | `Z` | 2.835073 | None |
 | 7 × 11 × 32 | 1,614 | **[1,610](../schemes_all_438/RECORD_7x11x32_m1610_ZT.json.gz)** | 4 | `ZT` | 2.836526 | None |
@@ -199,7 +190,6 @@ Baseline: [December 1, 2026 FMM catalog](EVIDENCE.md#baseline-and-comparison). S
 | 7 × 18 × 29 | 2,317 | **[2,295](../schemes_all_438/RECORD_7x18x29_m2295_ZT.json.gz)** | 22 | `ZT` | 2.829919 | None |
 | 7 × 18 × 30 | 2,375 | **[2,334](../schemes_all_438/RECORD_7x18x30_m2334_ZT.json.gz)** | 41 | `ZT` | 2.824410 | None |
 | 7 × 18 × 31 | 2,471 | **[2,442](../schemes_all_438/RECORD_7x18x31_m2442_Z.json.gz)** | 29 | `Z` | 2.829620 | [2,458 products](../schemes_all_438/RECORD_7x18x31_m2458_ZT.json.gz) |
-| 7 × 18 × 32 | 2,544 | **[2,531](../schemes_all_438/RECORD_7x18x32_m2531_Z.json.gz)** | 13 | `Z` | 2.831734 | [2,533 products](../schemes_all_438/RECORD_7x18x32_m2533_ZT.json.gz) |
 | 7 × 19 × 29 | 2,467 | **[2,449](../schemes_all_438/RECORD_7x19x29_m2449_ZT.json.gz)** | 18 | `ZT` | 2.834986 | None |
 | 7 × 19 × 30 | 2,532 | **[2,495](../schemes_all_438/RECORD_7x19x30_m2495_ZT.json.gz)** | 37 | `ZT` | 2.830127 | None |
 | 7 × 19 × 31 | 2,637 | **[2,609](../schemes_all_438/RECORD_7x19x31_m2609_Z.json.gz)** | 28 | `Z` | 2.835081 | [2,623 products](../schemes_all_438/RECORD_7x19x31_m2623_ZT.json.gz) |
@@ -213,14 +203,13 @@ Baseline: [December 1, 2026 FMM catalog](EVIDENCE.md#baseline-and-comparison). S
 | 7 × 20 × 31 | 2,753 | **[2,694](../schemes_all_438/RECORD_7x20x31_m2694_Z.json.gz)** | 59 | `Z` | 2.829202 | [2,716 products](../schemes_all_438/RECORD_7x20x31_m2716_ZT.json.gz) |
 | 7 × 20 × 32 | 2,822 | **[2,788](../schemes_all_438/RECORD_7x20x32_m2788_Z.json.gz)** | 34 | `Z` | 2.830756 | [2,808 products](../schemes_all_438/RECORD_7x20x32_m2808_ZT.json.gz) |
 | 7 × 21 × 28 | 2,612 | **[2,598](../schemes_all_438/RECORD_7x21x28_m2598_Z.json.gz)** | 14 | `Z` | 2.834137 | [2,610 products](../schemes_all_438/RECORD_7x21x28_m2610_ZT.json.gz) |
-| 7 × 21 × 30 | 2,769 | **[2,730](../schemes_all_438/RECORD_7x21x30_m2730_Q.json.gz)** | 39 | `Q` | 2.828553 | None |
+| 7 × 21 × 30 | 2,769 | **[2,730](../schemes_all_438/RECORD_7x21x30_m2730_Z.json.gz)** | 39 | `Z` | 2.828553 | None |
 | 7 × 21 × 31 | 2,874 | **[2,869](../schemes_all_438/RECORD_7x21x31_m2869_Z.json.gz)** | 5 | `Z` | 2.835229 | None |
 | 7 × 22 × 30 | 2,897 | **[2,885](../schemes_all_438/RECORD_7x22x30_m2885_Z.json.gz)** | 12 | `Z` | 2.832593 | [2,894 products](../schemes_all_438/RECORD_7x22x30_m2894_ZT.json.gz) |
 | 7 × 23 × 30 | 3,006 | **[2,989](../schemes_all_438/RECORD_7x23x30_m2989_Z.json.gz)** | 17 | `Z` | 2.830273 | None |
 | 7 × 23 × 31 | 3,139 | **[3,126](../schemes_all_438/RECORD_7x23x31_m3126_Z.json.gz)** | 13 | `Z` | 2.835164 | None |
 | 7 × 24 × 24 | 2,480 | **[2,466](../schemes_all_438/RECORD_7x24x24_m2466_ZT.json.gz)** | 14 | `ZT` | 2.822333 | None |
 | 7 × 24 × 25 | 2,608 | **[2,594](../schemes_all_438/RECORD_7x24x25_m2594_Z.json.gz)** | 14 | `Z` | 2.826720 | None |
-| 7 × 24 × 26 | 2,732 | **[2,728](../schemes_all_438/RECORD_7x24x26_m2728_Z.json.gz)** | 4 | `Z` | 2.831520 | [2,730 products](../schemes_all_438/RECORD_7x24x26_m2730_ZT.json.gz) |
 | 7 × 24 × 27 | 2,832 | **[2,824](../schemes_all_438/RECORD_7x24x27_m2824_Z.json.gz)** | 8 | `Z` | 2.831151 | None |
 | 7 × 24 × 28 | 2,908 | **[2,886](../schemes_all_438/RECORD_7x24x28_m2886_Z.json.gz)** | 22 | `Z` | 2.826680 | None |
 | 7 × 24 × 29 | 3,025 | **[2,994](../schemes_all_438/RECORD_7x24x29_m2994_Z.json.gz)** | 31 | `Z` | 2.827978 | None |
@@ -229,17 +218,17 @@ Baseline: [December 1, 2026 FMM catalog](EVIDENCE.md#baseline-and-comparison). S
 | 7 × 24 × 32 | 3,320 | **[3,282](../schemes_all_438/RECORD_7x24x32_m3282_Z.json.gz)** | 38 | `Z` | 2.827645 | [3,306 products](../schemes_all_438/RECORD_7x24x32_m3306_ZT.json.gz) |
 | 7 × 25 × 28 | 3,063 | **[3,036](../schemes_all_438/RECORD_7x25x28_m3036_Z.json.gz)** | 27 | `Z` | 2.830989 | None |
 | 7 × 25 × 30 | 3,243 | **[3,220](../schemes_all_438/RECORD_7x25x30_m3220_Z.json.gz)** | 23 | `Z` | 2.828795 | None |
-| 7 × 25 × 31 | 3,379 | **[3,372](../schemes_all_438/RECORD_7x25x31_m3372_Q.json.gz)** | 7 | `Q` | 2.834100 | None |
+| 7 × 25 × 31 | 3,379 | **[3,372](../schemes_all_438/RECORD_7x25x31_m3372_Z.json.gz)** | 7 | `Z` | 2.834100 | None |
 | 7 × 25 × 32 | 3,476 | **[3,452](../schemes_all_438/RECORD_7x25x32_m3452_Z.json.gz)** | 24 | `Z` | 2.831825 | None |
 | 7 × 28 × 29 | 3,524 | **[3,496](../schemes_all_438/RECORD_7x28x29_m3496_Z.json.gz)** | 28 | `Z` | 2.831343 | None |
 | 7 × 28 × 30 | 3,635 | **[3,546](../schemes_all_438/RECORD_7x28x30_m3546_Z.json.gz)** | 89 | `Z` | 2.825192 | None |
-| 7 × 28 × 31 | 3,765 | **[3,712](../schemes_all_438/RECORD_7x28x31_m3712_Q.json.gz)** | 53 | `Q` | 2.830313 | None |
+| 7 × 28 × 31 | 3,765 | **[3,712](../schemes_all_438/RECORD_7x28x31_m3712_Z.json.gz)** | 53 | `Z` | 2.830313 | None |
 | 7 × 29 × 30 | 3,738 | **[3,724](../schemes_all_438/RECORD_7x29x30_m3724_Z.json.gz)** | 14 | `Z` | 2.830677 | None |
 | 7 × 29 × 31 | 3,907 | **[3,889](../schemes_all_438/RECORD_7x29x31_m3889_Z.json.gz)** | 18 | `Z` | 2.834935 | None |
 | 7 × 29 × 32 | 4,028 | **[3,987](../schemes_all_438/RECORD_7x29x32_m3987_Z.json.gz)** | 41 | `Z` | 2.833187 | None |
 | 7 × 30 × 31 | 4,026 | **[3,988](../schemes_all_438/RECORD_7x30x31_m3988_Z.json.gz)** | 38 | `Z` | 2.832578 | None |
 | 7 × 30 × 32 | 4,128 | **[4,050](../schemes_all_438/RECORD_7x30x32_m4050_Z.json.gz)** | 78 | `Z` | 2.827625 | None |
-| 7 × 31 × 31 | 4,161 | **[4,159](../schemes_all_438/RECORD_7x31x31_m4159_Q.json.gz)** | 2 | `Q` | 2.836331 | None |
+| 7 × 31 × 31 | 4,161 | **[4,159](../schemes_all_438/RECORD_7x31x31_m4159_Z.json.gz)** | 2 | `Z` | 2.836331 | None |
 | 7 × 31 × 32 | 4,235 | **[4,230](../schemes_all_438/RECORD_7x31x32_m4230_Z.json.gz)** | 5 | `Z` | 2.831891 | None |
 | 8 × 9 × 31 | 1,420 | **[1,410](../schemes_all_438/RECORD_8x9x31_m1410_ZT.json.gz)** | 10 | `ZT` | 2.821296 | None |
 | 8 × 11 × 23 | 1,297 | **[1,295](../schemes_all_438/RECORD_8x11x23_m1295_ZT.json.gz)** | 2 | `ZT` | 2.824021 | None |
@@ -262,20 +251,19 @@ Baseline: [December 1, 2026 FMM catalog](EVIDENCE.md#baseline-and-comparison). S
 | 8 × 18 × 31 | 2,679 | **[2,646](../schemes_all_438/RECORD_8x18x31_m2646_Z.json.gz)** | 33 | `Z` | 2.813300 | [2,658 products](../schemes_all_438/RECORD_8x18x31_m2658_ZT.json.gz) |
 | 8 × 19 × 29 | 2,696 | **[2,676](../schemes_all_438/RECORD_8x19x29_m2676_ZT.json.gz)** | 20 | `ZT` | 2.821563 | None |
 | 8 × 19 × 30 | 2,775 | **[2,728](../schemes_all_438/RECORD_8x19x30_m2728_ZT.json.gz)** | 47 | `ZT` | 2.817063 | None |
-| 8 × 19 × 31 | 2,879 | **[2,850](../schemes_all_438/RECORD_8x19x31_m2850_Q.json.gz)** | 29 | `Q` | 2.821660 | [2,870 products](../schemes_all_438/RECORD_8x19x31_m2870_ZT.json.gz) |
+| 8 × 19 × 31 | 2,879 | **[2,850](../schemes_all_438/RECORD_8x19x31_m2850_Z.json.gz)** | 29 | `Z` | 2.821660 | [2,870 products](../schemes_all_438/RECORD_8x19x31_m2870_ZT.json.gz) |
 | 8 × 20 × 31 | 2,992 | **[2,987](../schemes_all_438/RECORD_8x20x31_m2987_ZT.json.gz)** | 5 | `ZT` | 2.821203 | None |
 | 8 × 21 × 25 | 2,569 | **[2,550](../schemes_all_438/RECORD_8x21x25_m2550_Z.json.gz)** | 19 | `Z` | 2.820568 | None |
 | 8 × 21 × 27 | 2,777 | **[2,770](../schemes_all_438/RECORD_8x21x27_m2770_Z.json.gz)** | 7 | `Z` | 2.824272 | None |
 | 8 × 21 × 29 | 2,937 | **[2,930](../schemes_all_438/RECORD_8x21x29_m2930_Z.json.gz)** | 7 | `Z` | 2.820344 | None |
-| 8 × 21 × 31 | 3,126 | **[3,102](../schemes_all_438/RECORD_8x21x31_m3102_Q.json.gz)** | 24 | `Q` | 2.818362 | None |
+| 8 × 21 × 31 | 3,126 | **[3,102](../schemes_all_438/RECORD_8x21x31_m3102_Z.json.gz)** | 24 | `Z` | 2.818362 | None |
 | 9 × 10 × 17 | 988 | **[980](../schemes_all_438/RECORD_9x10x17_m980_Z.json.gz)** | 8 | `Z` | 2.817754 | None |
 | 9 × 10 × 19 | 1,101 | **[1,086](../schemes_all_438/RECORD_9x10x19_m1086_Z.json.gz)** | 15 | `Z` | 2.817043 | None |
 | 9 × 10 × 20 | 1,150 | **[1,141](../schemes_all_438/RECORD_9x10x20_m1141_Z.json.gz)** | 9 | `Z` | 2.817539 | None |
 | 9 × 10 × 22 | 1,260 | **[1,251](../schemes_all_438/RECORD_9x10x22_m1251_Z.json.gz)** | 9 | `Z` | 2.818537 | None |
 | 9 × 10 × 29 | 1,650 | **[1,646](../schemes_all_438/RECORD_9x10x29_m1646_Z.json.gz)** | 4 | `Z` | 2.824204 | None |
-| 9 × 10 × 31 | 1,761 | **[1,755](../schemes_all_438/RECORD_9x10x31_m1755_Q.json.gz)** | 6 | `Q` | 2.824710 | None |
 | 9 × 13 × 31 | 2,250 | **[2,241](../schemes_all_438/RECORD_9x13x31_m2241_ZT.json.gz)** | 9 | `ZT` | 2.823765 | None |
-| 9 × 14 × 19 | 1,518 | **[1,515](../schemes_all_438/RECORD_9x14x19_m1515_Q.json.gz)** | 3 | `Q` | 2.823583 | None |
+| 9 × 14 × 19 | 1,518 | **[1,515](../schemes_all_438/RECORD_9x14x19_m1515_Z.json.gz)** | 3 | `Z` | 2.823583 | None |
 | 9 × 16 × 29 | 2,502 | **[2,489](../schemes_all_438/RECORD_9x16x29_m2489_ZT.json.gz)** | 13 | `ZT` | 2.813794 | None |
 | 9 × 16 × 31 | 2,676 | **[2,622](../schemes_all_438/RECORD_9x16x31_m2622_ZT.json.gz)** | 54 | `ZT` | 2.810047 | None |
 | 9 × 16 × 32 | 2,756 | **[2,713](../schemes_all_438/RECORD_9x16x32_m2713_ZT.json.gz)** | 43 | `ZT` | 2.811605 | None |
@@ -285,33 +273,32 @@ Baseline: [December 1, 2026 FMM catalog](EVIDENCE.md#baseline-and-comparison). S
 | 9 × 20 × 25 | 2,672 | **[2,670](../schemes_all_438/RECORD_9x20x25_m2670_ZT.json.gz)** | 2 | `ZT` | 2.813834 | None |
 | 9 × 20 × 31 | 3,306 | **[3,252](../schemes_all_438/RECORD_9x20x31_m3252_Z.json.gz)** | 54 | `Z` | 2.812245 | [3,300 products](../schemes_all_438/RECORD_9x20x31_m3300_ZT.json.gz) |
 | 9 × 20 × 32 | 3,405 | **[3,382](../schemes_all_438/RECORD_9x20x32_m3382_Z.json.gz)** | 23 | `Z` | 2.815514 | None |
-| 9 × 22 × 28 | 3,286 | **[3,274](../schemes_all_438/RECORD_9x22x28_m3274_Q.json.gz)** | 12 | `Q` | 2.816702 | None |
+| 9 × 22 × 28 | 3,286 | **[3,274](../schemes_all_438/RECORD_9x22x28_m3274_Z.json.gz)** | 12 | `Z` | 2.816702 | None |
 | 9 × 22 × 29 | 3,400 | **[3,391](../schemes_all_438/RECORD_9x22x29_m3391_Z.json.gz)** | 9 | `Z` | 2.817453 | None |
 | 9 × 22 × 31 | 3,628 | **[3,606](../schemes_all_438/RECORD_9x22x31_m3606_Z.json.gz)** | 22 | `Z` | 2.817054 | None |
 | 9 × 23 × 25 | 3,059 | **[3,035](../schemes_all_438/RECORD_9x23x25_m3035_Z.json.gz)** | 24 | `Z` | 2.812797 | None |
-| 9 × 23 × 28 | 3,393 | **[3,372](../schemes_all_438/RECORD_9x23x28_m3372_Q.json.gz)** | 21 | `Q` | 2.812464 | None |
+| 9 × 23 × 28 | 3,393 | **[3,372](../schemes_all_438/RECORD_9x23x28_m3372_Z.json.gz)** | 21 | `Z` | 2.812464 | None |
 | 9 × 23 × 29 | 3,545 | **[3,521](../schemes_all_438/RECORD_9x23x29_m3521_Z.json.gz)** | 24 | `Z` | 2.816030 | None |
 | 9 × 23 × 30 | 3,580 | **[3,576](../schemes_all_438/RECORD_9x23x30_m3576_Z.json.gz)** | 4 | `Z` | 2.810423 | None |
 | 9 × 23 × 31 | 3,783 | **[3,747](../schemes_all_438/RECORD_9x23x31_m3747_Z.json.gz)** | 36 | `Z` | 2.815896 | None |
 | 9 × 23 × 32 | 3,902 | **[3,874](../schemes_all_438/RECORD_9x23x32_m3874_Z.json.gz)** | 28 | `Z` | 2.817100 | None |
 | 9 × 24 × 25 | 3,120 | **[3,084](../schemes_all_438/RECORD_9x24x25_m3084_Z.json.gz)** | 36 | `Z` | 2.804458 | None |
 | 9 × 25 × 25 | 3,332 | **[3,289](../schemes_all_438/RECORD_9x25x25_m3289_Z.json.gz)** | 43 | `Z` | 2.813559 | None |
-| 9 × 25 × 26 | 3,456 | **[3,436](../schemes_all_438/RECORD_9x25x26_m3436_Q.json.gz)** | 20 | `Q` | 2.815960 | None |
 | 9 × 25 × 28 | 3,654 | **[3,636](../schemes_all_438/RECORD_9x25x28_m3636_Z.json.gz)** | 18 | `Z` | 2.811507 | None |
 | 9 × 25 × 29 | 3,837 | **[3,819](../schemes_all_438/RECORD_9x25x29_m3819_Z.json.gz)** | 18 | `Z` | 2.817046 | None |
 | 9 × 25 × 31 | 4,095 | **[4,065](../schemes_all_438/RECORD_9x25x31_m4065_Z.json.gz)** | 30 | `Z` | 2.816979 | None |
 | 9 × 25 × 32 | 4,210 | **[4,146](../schemes_all_438/RECORD_9x25x32_m4146_Z.json.gz)** | 64 | `Z` | 2.813573 | None |
 | 9 × 26 × 31 | 4,250 | **[4,238](../schemes_all_438/RECORD_9x26x31_m4238_Z.json.gz)** | 12 | `Z` | 2.818615 | None |
 | 9 × 26 × 32 | 4,384 | **[4,362](../schemes_all_438/RECORD_9x26x32_m4362_Z.json.gz)** | 22 | `Z` | 2.818282 | None |
-| 9 × 27 × 28 | 3,960 | **[3,954](../schemes_all_438/RECORD_9x27x28_m3954_Q.json.gz)** | 6 | `Q` | 2.815490 | None |
-| 9 × 28 × 29 | 4,202 | **[4,175](../schemes_all_438/RECORD_9x28x29_m4175_Q.json.gz)** | 27 | `Q` | 2.811215 | None |
+| 9 × 27 × 28 | 3,960 | **[3,954](../schemes_all_438/RECORD_9x27x28_m3954_Z.json.gz)** | 6 | `Z` | 2.815490 | None |
+| 9 × 28 × 29 | 4,202 | **[4,175](../schemes_all_438/RECORD_9x28x29_m4175_Z.json.gz)** | 27 | `Z` | 2.811215 | None |
 | 9 × 28 × 31 | 4,516 | **[4,470](../schemes_all_438/RECORD_9x28x31_m4470_Z.json.gz)** | 46 | `Z` | 2.813150 | None |
-| 9 × 29 × 29 | 4,450 | **[4,390](../schemes_all_438/RECORD_9x29x29_m4390_Q.json.gz)** | 60 | `Q` | 2.817037 | None |
+| 9 × 29 × 29 | 4,450 | **[4,390](../schemes_all_438/RECORD_9x29x29_m4390_Z.json.gz)** | 60 | `Z` | 2.817037 | None |
 | 9 × 29 × 30 | 4,500 | **[4,484](../schemes_all_438/RECORD_9x29x30_m4484_Z.json.gz)** | 16 | `Z` | 2.813474 | None |
-| 9 × 29 × 31 | 4,757 | **[4,678](../schemes_all_438/RECORD_9x29x31_m4678_Q.json.gz)** | 79 | `Q` | 2.817342 | None |
+| 9 × 29 × 31 | 4,757 | **[4,678](../schemes_all_438/RECORD_9x29x31_m4678_Z.json.gz)** | 79 | `Z` | 2.817342 | None |
 | 9 × 29 × 32 | 4,842 | **[4,783](../schemes_all_438/RECORD_9x29x32_m4783_Z.json.gz)** | 59 | `Z` | 2.814812 | None |
-| 9 × 30 × 31 | 4,810 | **[4,752](../schemes_all_438/RECORD_9x30x31_m4752_Q.json.gz)** | 58 | `Q` | 2.811981 | None |
-| 9 × 31 × 31 | 5,080 | **[4,983](../schemes_all_438/RECORD_9x31x31_m4983_Q.json.gz)** | 97 | `Q` | 2.817518 | None |
+| 9 × 30 × 31 | 4,810 | **[4,752](../schemes_all_438/RECORD_9x30x31_m4752_Z.json.gz)** | 58 | `Z` | 2.811981 | None |
+| 9 × 31 × 31 | 5,080 | **[4,983](../schemes_all_438/RECORD_9x31x31_m4983_Z.json.gz)** | 97 | `Z` | 2.817518 | None |
 | 9 × 31 × 32 | 5,139 | **[5,076](../schemes_all_438/RECORD_9x31x32_m5076_Z.json.gz)** | 63 | `Z` | 2.813783 | None |
 | 10 × 16 × 31 | 2,998 | **[2,986](../schemes_all_438/RECORD_10x16x31_m2986_ZT.json.gz)** | 12 | `ZT` | 2.821085 | None |
 | 10 × 19 × 30 | 3,433 | **[3,416](../schemes_all_438/RECORD_10x19x30_m3416_Z.json.gz)** | 17 | `Z` | 2.822393 | None |
@@ -326,15 +313,15 @@ Baseline: [December 1, 2026 FMM catalog](EVIDENCE.md#baseline-and-comparison). S
 | 10 × 31 × 31 | 5,592 | **[5,581](../schemes_all_438/RECORD_10x31x31_m5581_ZT.json.gz)** | 11 | `ZT` | 2.822224 | None |
 | 11 × 12 × 20 | 1,636 | **[1,633](../schemes_all_438/RECORD_11x12x20_m1633_ZT.json.gz)** | 3 | `ZT` | 2.817088 | None |
 | 11 × 13 × 20 | 1,804 | **[1,803](../schemes_all_438/RECORD_11x13x20_m1803_Z.json.gz)** | 1 | `Z` | 2.826086 | None |
-| 11 × 18 × 28 | 3,293 | **[3,276](../schemes_all_438/RECORD_11x18x28_m3276_Q.json.gz)** | 17 | `Q` | 2.816915 | None |
+| 11 × 18 × 28 | 3,293 | **[3,276](../schemes_all_438/RECORD_11x18x28_m3276_Z.json.gz)** | 17 | `Z` | 2.816915 | None |
 | 11 × 18 × 30 | 3,505 | **[3,492](../schemes_all_438/RECORD_11x18x30_m3492_Z.json.gz)** | 13 | `Z` | 2.816594 | None |
 | 11 × 19 × 30 | 3,747 | **[3,742](../schemes_all_438/RECORD_11x19x30_m3742_Z.json.gz)** | 5 | `Z` | 2.822901 | None |
 | 11 × 20 × 21 | 2,828 | **[2,816](../schemes_all_438/RECORD_11x20x21_m2816_ZT.json.gz)** | 12 | `ZT` | 2.823986 | None |
-| 11 × 21 × 28 | 3,879 | **[3,868](../schemes_all_438/RECORD_11x21x28_m3868_Q.json.gz)** | 11 | `Q` | 2.824222 | None |
-| 11 × 21 × 29 | 4,038 | **[3,964](../schemes_all_438/RECORD_11x21x29_m3964_Q.json.gz)** | 74 | `Q` | 2.821321 | None |
-| 11 × 21 × 30 | 4,120 | **[4,050](../schemes_all_438/RECORD_11x21x30_m4050_Q.json.gz)** | 70 | `Q` | 2.817786 | None |
-| 11 × 21 × 31 | 4,280 | **[4,245](../schemes_all_438/RECORD_11x21x31_m4245_Q.json.gz)** | 35 | `Q` | 2.823270 | None |
-| 11 × 25 × 28 | 4,572 | **[4,567](../schemes_all_438/RECORD_11x25x28_m4567_Q.json.gz)** | 5 | `Q` | 2.824886 | None |
+| 11 × 21 × 28 | 3,879 | **[3,868](../schemes_all_438/RECORD_11x21x28_m3868_Z.json.gz)** | 11 | `Z` | 2.824222 | None |
+| 11 × 21 × 29 | 4,038 | **[3,964](../schemes_all_438/RECORD_11x21x29_m3964_Z.json.gz)** | 74 | `Z` | 2.821321 | None |
+| 11 × 21 × 30 | 4,120 | **[4,050](../schemes_all_438/RECORD_11x21x30_m4050_Z.json.gz)** | 70 | `Z` | 2.817786 | None |
+| 11 × 21 × 31 | 4,280 | **[4,245](../schemes_all_438/RECORD_11x21x31_m4245_Z.json.gz)** | 35 | `Z` | 2.823270 | None |
+| 11 × 25 × 28 | 4,572 | **[4,567](../schemes_all_438/RECORD_11x25x28_m4567_Z.json.gz)** | 5 | `Z` | 2.824886 | None |
 | 12 × 13 × 20 | 1,913 | **[1,911](../schemes_all_438/RECORD_12x13x20_m1911_ZT.json.gz)** | 2 | `ZT` | 2.817214 | None |
 | 12 × 16 × 31 | 3,452 | **[3,438](../schemes_all_438/RECORD_12x16x31_m3438_ZT.json.gz)** | 14 | `ZT` | 2.810560 | None |
 | 12 × 18 × 25 | 3,104 | **[3,084](../schemes_all_438/RECORD_12x18x25_m3084_Z.json.gz)** | 20 | `Z` | 2.804458 | None |
@@ -362,7 +349,6 @@ Baseline: [December 1, 2026 FMM catalog](EVIDENCE.md#baseline-and-comparison). S
 | 13 × 18 × 23 | 3,224 | **[3,201](../schemes_all_438/RECORD_13x18x23_m3201_Z.json.gz)** | 23 | `Z` | 2.818552 | None |
 | 13 × 18 × 24 | 3,278 | **[3,252](../schemes_all_438/RECORD_13x18x24_m3252_Z.json.gz)** | 26 | `Z` | 2.810150 | None |
 | 13 × 18 × 25 | 3,494 | **[3,458](../schemes_all_438/RECORD_13x18x25_m3458_Z.json.gz)** | 36 | `Z` | 2.818167 | None |
-| 13 × 18 × 26 | 3,626 | **[3,617](../schemes_all_438/RECORD_13x18x26_m3617_Z.json.gz)** | 9 | `Z` | 2.820960 | None |
 | 13 × 18 × 28 | 3,870 | **[3,816](../schemes_all_438/RECORD_13x18x28_m3816_Z.json.gz)** | 54 | `Z` | 2.815454 | None |
 | 13 × 18 × 29 | 4,010 | **[4,008](../schemes_all_438/RECORD_13x18x29_m4008_Z.json.gz)** | 2 | `Z` | 2.820948 | None |
 | 13 × 18 × 30 | 4,114 | **[4,092](../schemes_all_438/RECORD_13x18x30_m4092_Z.json.gz)** | 22 | `Z` | 2.817176 | None |
@@ -376,9 +362,9 @@ Baseline: [December 1, 2026 FMM catalog](EVIDENCE.md#baseline-and-comparison). S
 | 13 × 20 × 31 | 4,714 | **[4,694](../schemes_all_438/RECORD_13x20x31_m4694_ZT.json.gz)** | 20 | `ZT` | 2.819684 | None |
 | 13 × 21 × 21 | 3,481 | **[3,451](../schemes_all_438/RECORD_13x21x21_m3451_Z.json.gz)** | 30 | `Z` | 2.824044 | None |
 | 13 × 21 × 28 | 4,527 | **[4,524](../schemes_all_438/RECORD_13x21x28_m4524_Z.json.gz)** | 3 | `Z` | 2.824018 | None |
-| 13 × 21 × 29 | 4,696 | **[4,650](../schemes_all_438/RECORD_13x21x29_m4650_Q.json.gz)** | 46 | `Q` | 2.822159 | None |
-| 13 × 21 × 30 | 4,784 | **[4,756](../schemes_all_438/RECORD_13x21x30_m4756_Q.json.gz)** | 28 | `Q` | 2.819046 | None |
-| 13 × 21 × 31 | 4,983 | **[4,976](../schemes_all_438/RECORD_13x21x31_m4976_Q.json.gz)** | 7 | `Q` | 2.823825 | None |
+| 13 × 21 × 29 | 4,696 | **[4,650](../schemes_all_438/RECORD_13x21x29_m4650_Z.json.gz)** | 46 | `Z` | 2.822159 | None |
+| 13 × 21 × 30 | 4,784 | **[4,756](../schemes_all_438/RECORD_13x21x30_m4756_Z.json.gz)** | 28 | `Z` | 2.819046 | None |
+| 13 × 21 × 31 | 4,983 | **[4,976](../schemes_all_438/RECORD_13x21x31_m4976_Z.json.gz)** | 7 | `Z` | 2.823825 | None |
 | 13 × 25 × 28 | 5,339 | **[5,296](../schemes_all_438/RECORD_13x25x28_m5296_ZT.json.gz)** | 43 | `ZT` | 2.821856 | None |
 | 13 × 25 × 30 | 5,660 | **[5,634](../schemes_all_438/RECORD_13x25x30_m5634_ZT.json.gz)** | 26 | `ZT` | 2.820867 | None |
 | 13 × 26 × 28 | 5,578 | **[5,548](../schemes_all_438/RECORD_13x26x28_m5548_ZT.json.gz)** | 30 | `ZT` | 2.825000 | None |
@@ -392,7 +378,7 @@ Baseline: [December 1, 2026 FMM catalog](EVIDENCE.md#baseline-and-comparison). S
 | 13 × 30 × 31 | 6,913 | **[6,903](../schemes_all_438/RECORD_13x30x31_m6903_ZT.json.gz)** | 10 | `ZT` | 2.821144 | None |
 | 13 × 30 × 32 | 7,084 | **[6,996](../schemes_all_438/RECORD_13x30x32_m6996_ZT.json.gz)** | 88 | `ZT` | 2.815905 | None |
 | 13 × 31 × 32 | 7,322 | **[7,306](../schemes_all_438/RECORD_13x31x32_m7306_ZT.json.gz)** | 16 | `ZT` | 2.819892 | None |
-| 14 × 18 × 28 | 4,134 | **[4,071](../schemes_all_438/RECORD_14x18x28_m4071_Q.json.gz)** | 63 | `Q` | 2.813808 | None |
+| 14 × 18 × 28 | 4,134 | **[4,071](../schemes_all_438/RECORD_14x18x28_m4071_Z.json.gz)** | 63 | `Z` | 2.813808 | None |
 | 14 × 20 × 27 | 4,454 | **[4,446](../schemes_all_438/RECORD_14x20x27_m4446_Z.json.gz)** | 8 | `Z` | 2.821670 | None |
 | 14 × 25 × 29 | 5,885 | **[5,854](../schemes_all_438/RECORD_14x25x29_m5854_ZT.json.gz)** | 31 | `ZT` | 2.821029 | None |
 | 14 × 25 × 31 | 6,266 | **[6,199](../schemes_all_438/RECORD_14x25x31_m6199_ZT.json.gz)** | 67 | `ZT` | 2.819270 | None |
@@ -403,7 +389,7 @@ Baseline: [December 1, 2026 FMM catalog](EVIDENCE.md#baseline-and-comparison). S
 | 15 × 16 × 26 | 3,654 | **[3,642](../schemes_all_438/RECORD_15x16x26_m3642_ZT.json.gz)** | 12 | `ZT` | 2.815152 | None |
 | 15 × 16 × 29 | 4,044 | **[4,034](../schemes_all_438/RECORD_15x16x29_m4034_ZT.json.gz)** | 10 | `ZT` | 2.815068 | None |
 | 15 × 16 × 31 | 4,278 | **[4,272](../schemes_all_438/RECORD_15x16x31_m4272_ZT.json.gz)** | 6 | `ZT` | 2.813299 | None |
-| 15 × 17 × 28 | 4,168 | **[4,140](../schemes_all_438/RECORD_15x17x28_m4140_Q.json.gz)** | 28 | `Q` | 2.815737 | None |
+| 15 × 17 × 28 | 4,168 | **[4,140](../schemes_all_438/RECORD_15x17x28_m4140_Z.json.gz)** | 28 | `Z` | 2.815737 | None |
 | 15 × 19 × 20 | 3,409 | **[3,348](../schemes_all_438/RECORD_15x19x20_m3348_ZT.json.gz)** | 61 | `ZT` | 2.815418 | None |
 | 15 × 19 × 24 | 3,960 | **[3,936](../schemes_all_438/RECORD_15x19x24_m3936_Z.json.gz)** | 24 | `Z` | 2.812257 | None |
 | 15 × 19 × 25 | 4,216 | **[4,169](../schemes_all_438/RECORD_15x19x25_m4169_Z.json.gz)** | 47 | `Z` | 2.818765 | [4,212 products](../schemes_all_438/RECORD_15x19x25_m4212_ZT.json.gz) |
@@ -441,7 +427,7 @@ Baseline: [December 1, 2026 FMM catalog](EVIDENCE.md#baseline-and-comparison). S
 | 16 × 23 × 30 | 6,160 | **[6,105](../schemes_all_438/RECORD_16x23x30_m6105_ZT.json.gz)** | 55 | `ZT` | 2.809088 | None |
 | 16 × 24 × 31 | 6,549 | **[6,514](../schemes_all_438/RECORD_16x24x31_m6514_ZT.json.gz)** | 35 | `ZT` | 2.807263 | None |
 | 16 × 25 × 30 | 6,645 | **[6,582](../schemes_all_438/RECORD_16x25x30_m6582_ZT.json.gz)** | 63 | `ZT` | 2.808180 | None |
-| 17 × 20 × 21 | 4,174 | **[4,140](../schemes_all_438/RECORD_17x20x21_m4140_Q.json.gz)** | 34 | `Q` | 2.815737 | None |
+| 17 × 20 × 21 | 4,174 | **[4,140](../schemes_all_438/RECORD_17x20x21_m4140_Z.json.gz)** | 34 | `Z` | 2.815737 | None |
 | 18 × 20 × 31 | 6,247 | **[6,180](../schemes_all_438/RECORD_18x20x31_m6180_ZT.json.gz)** | 67 | `ZT` | 2.809760 | None |
 | 18 × 28 × 31 | 8,541 | **[8,496](../schemes_all_438/RECORD_18x28x31_m8496_Z.json.gz)** | 45 | `Z` | 2.810736 | None |
 | 19 × 28 × 30 | 8,781 | **[8,724](../schemes_all_438/RECORD_19x28x30_m8724_Z.json.gz)** | 57 | `Z` | 2.812766 | [8,765 products](../schemes_all_438/RECORD_19x28x30_m8765_ZT.json.gz) |
@@ -451,4 +437,4 @@ Baseline: [December 1, 2026 FMM catalog](EVIDENCE.md#baseline-and-comparison). S
 | 20 × 25 × 27 | 7,540 | **[7,500](../schemes_all_438/RECORD_20x25x27_m7500_ZT.json.gz)** | 40 | `ZT` | 2.814587 | None |
 | 20 × 28 × 31 | 9,525 | **[9,485](../schemes_all_438/RECORD_20x28x31_m9485_Z.json.gz)** | 40 | `Z` | 2.814240 | None |
 
-The [manifest](../all_438_certified_manifest.json) also records oriented dimensions, decompressed JSON hashes, compressed sizes, and equation counts. The [full verification record](../results/README.md) checks every linked decomposition.
+The [manifest](../all_438_certified_manifest.json) also records oriented dimensions, decompressed JSON hashes, compressed sizes, and equation counts. The [full verification record](../results/README.md) checks every linked certificate.

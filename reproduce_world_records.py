@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Verify committed FMM certificates and the pinned baseline comparison.
 
-Default: three featured certificates. --all: exactly the 499 manifest targets.
+Default: three featured certificates. --all: exactly the 482 manifest targets (424 irreducible pure-Z/ZT primary + 58 extra ternary variants).
 No search or materialization runs implicitly. See docs/VERIFY.md for prerequisites.
 """
 from __future__ import annotations
@@ -56,7 +56,7 @@ def verify_one(base: Path, binary: Path, target: dict) -> str:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     selection = parser.add_mutually_exclusive_group()
-    selection.add_argument("--all", action="store_true", help="verify all 499 manifest certificates")
+    selection.add_argument("--all", action="store_true", help="verify all 482 manifest certificates")
     selection.add_argument("--format", metavar="MxNxP", help="verify one format and its optional ternary variant")
     parser.add_argument("--jobs", type=int, default=1, help="concurrent native checks (default: 1)")
     args = parser.parse_args()
@@ -79,7 +79,7 @@ def main() -> None:
     elif not args.all:
         targets = [t for t in targets if tuple(t["format"]) in FEATURED and not t["variant"]]
 
-    print("[1/4] Pinned baseline SHA-256 and complete 499-file inventory match.", flush=True)
+    print("[1/4] Pinned baseline SHA-256 and complete 482-file pure-Z/ZT inventory match.", flush=True)
     binary = compile_verifier(base)
     print(f"[2/4] Checking hashes, coefficient bounds and all Brent equations for {len(targets)} certificates; jobs={args.jobs}.", flush=True)
     with concurrent.futures.ThreadPoolExecutor(max_workers=args.jobs) as pool:
@@ -105,12 +105,12 @@ def main() -> None:
         raise RuntimeError("Catalog update differs from closure of the explicit ranks")
     if improvements != 517:
         raise RuntimeError(f"Expected 517 catalog improvements; got {improvements}")
-    print("[4/4] Catalog reproduced: 517 improved entries = 438 explicit + 79 consequences; zero closure violations.", flush=True)
+    print(f"[4/4] Catalog reproduced: 517 improved entries = {len(manifest)} irreducible explicit (100% Z/ZT) + {517 - len(manifest)} consequences; zero closure violations.", flush=True)
     equations = sum(t["brent_equations_checked"] for t in targets)
     formats = len({tuple(t["format"]) for t in targets})
     print(f"\nPASS: {len(targets)}/{len(targets)} selected certificates, {formats} formats, {equations:,} scalar equations; {time.perf_counter()-start:.2f}s.", flush=True)
     if not args.all:
-        print("The full 499-certificate equation check requires --all. Inventory and catalog checks do not imply unselected identities were checked.")
+        print("The full 482-certificate equation check requires --all. Inventory and catalog checks do not imply unselected identities were checked.")
 
 
 if __name__ == "__main__":
